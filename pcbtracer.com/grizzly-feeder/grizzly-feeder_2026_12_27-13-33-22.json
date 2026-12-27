@@ -1,0 +1,5990 @@
+{
+  "version": 1,
+  "fileType": "PCB_REVERSE_ENGINEERING_AUTOSAVE",
+  "savedAt": "2026-12-27T21:33:22.777Z",
+  "view": {
+    "currentView": "overlay",
+    "viewScale": 1.5479341055999998,
+    "cameraWorldCenter": {
+      "x": -7489.09075795247,
+      "y": -1072.7050039171675
+    },
+    "showBothLayers": true,
+    "selectedDrawingLayer": "top"
+  },
+  "images": {
+    "top": {
+      "name": "front.jpg",
+      "width": 1920,
+      "height": 957,
+      "filePath": "images/front.jpg",
+      "x": -7924.265265142608,
+      "y": -1185.3448027627537,
+      "scale": 1,
+      "rotation": 0,
+      "flipX": false,
+      "flipY": false,
+      "skewX": 0,
+      "skewY": 0,
+      "keystoneV": 0,
+      "keystoneH": 0,
+      "brightness": 100,
+      "contrast": 100
+    },
+    "bottom": {
+      "name": "back.jpg",
+      "width": 1887,
+      "height": 961,
+      "filePath": "images/back.jpg",
+      "x": -7964.838096075394,
+      "y": -1110.2790734531984,
+      "scale": 1,
+      "rotation": 0,
+      "flipX": true,
+      "flipY": false,
+      "skewX": 0,
+      "skewY": 0,
+      "keystoneV": 0,
+      "keystoneH": 0,
+      "brightness": 100,
+      "contrast": 100,
+      "homography": [
+        -0.9595720776532299,
+        -0.1312656829714858,
+        1892.195291587677,
+        -0.059059451667899304,
+        0.897728836764272,
+        57.93184925500984,
+        -0.00003638740528431053,
+        -0.00008345485582749109,
+        1
+      ],
+      "autoAlignLandmarks": [
+        {
+          "index": 1,
+          "top": {
+            "x": 1819.718149862824,
+            "y": 109.70453246456361
+          },
+          "bottom": {
+            "x": 82.56087105624272,
+            "y": 62.101766117970556
+          }
+        },
+        {
+          "index": 2,
+          "top": {
+            "x": 1838.2366683813425,
+            "y": 827.2971250571562
+          },
+          "bottom": {
+            "x": 80.24605624142782,
+            "y": 798.2128772290816
+          }
+        },
+        {
+          "index": 3,
+          "top": {
+            "x": 116.01444615912033,
+            "y": 95.81564357567476
+          },
+          "bottom": {
+            "x": 1839.5053155006872,
+            "y": 154.69435871056317
+          }
+        },
+        {
+          "index": 4,
+          "top": {
+            "x": 92.86629801097217,
+            "y": 824.9823102423413
+          },
+          "bottom": {
+            "x": 1772.3756858710576,
+            "y": 846.8239883401928
+          }
+        }
+      ],
+      "preAlignmentState": {
+        "x": -40.57283093278507,
+        "y": 75.06572930955602,
+        "scale": 1,
+        "rotation": 0,
+        "flipX": false,
+        "flipY": false,
+        "skewX": 0,
+        "skewY": 0
+      }
+    },
+    "extra": [],
+    "layerOrder": [
+      0,
+      1
+    ]
+  },
+  "projectDirectoryName": "grizzly-feeder",
+  "drawing": {
+    "drawingStrokes": [
+      {
+        "id": "1797737445765-pad",
+        "points": [
+          {
+            "id": 3,
+            "x": -8614.4638,
+            "y": -1354.6199
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$14",
+        "netName": "SMPS_SOURCE_GND"
+      },
+      {
+        "id": "1797737447648-pad",
+        "points": [
+          {
+            "id": 4,
+            "x": -8618.34,
+            "y": -1287.1752
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$2",
+        "netName": "SMPS_OUTPUT_DC"
+      },
+      {
+        "id": "1797737450976-pad",
+        "points": [
+          {
+            "id": 5,
+            "x": -8556.3218,
+            "y": -1539.8991
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$18",
+        "netName": "SMPS_DRAIN_PIN8"
+      },
+      {
+        "id": "1797737453101-pad",
+        "points": [
+          {
+            "id": 6,
+            "x": -8523.7623,
+            "y": -1539.1239
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$19",
+        "netName": "SMPS_DRAIN_PIN7"
+      },
+      {
+        "id": "1797737455247-pad",
+        "points": [
+          {
+            "id": 7,
+            "x": -8492.7532,
+            "y": -1539.1239
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$20",
+        "netName": "SMPS_DRAIN_PIN6"
+      },
+      {
+        "id": "1797737456780-pad",
+        "points": [
+          {
+            "id": 8,
+            "x": -8459.4185,
+            "y": -1536.7982
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$9",
+        "netName": "DC_HI"
+      },
+      {
+        "id": "1797737458777-pad",
+        "points": [
+          {
+            "id": 9,
+            "x": -8558.6475,
+            "y": -1442.9958
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$14",
+        "netName": "SMPS_SOURCE_GND"
+      },
+      {
+        "id": "1797737459807-pad",
+        "points": [
+          {
+            "id": 10,
+            "x": -8529.1889,
+            "y": -1439.8948
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$14",
+        "netName": "SMPS_SOURCE_GND"
+      },
+      {
+        "id": "1797737460795-pad",
+        "points": [
+          {
+            "id": 11,
+            "x": -8498.1798,
+            "y": -1440.6701
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$15",
+        "netName": "SMPS_FB"
+      },
+      {
+        "id": "1797737462256-pad",
+        "points": [
+          {
+            "id": 12,
+            "x": -8463.2946,
+            "y": -1438.3444
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$4",
+        "netName": "SMPS_VDD"
+      },
+      {
+        "id": "1797737470251-pad",
+        "points": [
+          {
+            "id": 13,
+            "x": -8556.3218,
+            "y": -1404.2344
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$14",
+        "netName": "SMPS_SOURCE_GND"
+      },
+      {
+        "id": "1797737471573-pad",
+        "points": [
+          {
+            "id": 14,
+            "x": -8494.3037,
+            "y": -1404.2344
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$15",
+        "netName": "SMPS_FB"
+      },
+      {
+        "id": "1797737473184-pad",
+        "points": [
+          {
+            "id": 15,
+            "x": -8556.3218,
+            "y": -1351.519
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$14",
+        "netName": "SMPS_SOURCE_GND"
+      },
+      {
+        "id": "1797737474997-pad",
+        "points": [
+          {
+            "id": 16,
+            "x": -8500.5055,
+            "y": -1346.8676
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$4",
+        "netName": "SMPS_VDD"
+      },
+      {
+        "id": "1797737476792-pad",
+        "points": [
+          {
+            "id": 17,
+            "x": -8556.3218,
+            "y": -1273.2211
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$14",
+        "netName": "SMPS_SOURCE_GND"
+      },
+      {
+        "id": "1797737478693-pad",
+        "points": [
+          {
+            "id": 18,
+            "x": -8499.7303,
+            "y": -1270.1202
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$3",
+        "netName": "SMPS_FB_REF"
+      },
+      {
+        "id": "1797737480119-pad",
+        "points": [
+          {
+            "id": 19,
+            "x": -8436.1617,
+            "y": -1398.0326
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$15",
+        "netName": "SMPS_FB"
+      },
+      {
+        "id": "1797737482363-pad",
+        "points": [
+          {
+            "id": 20,
+            "x": -8439.2626,
+            "y": -1273.9963
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$3",
+        "netName": "SMPS_FB_REF"
+      },
+      {
+        "id": "1797737485773-pad",
+        "points": [
+          {
+            "id": 21,
+            "x": -8394.2994,
+            "y": -1531.3716
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$13",
+        "netName": "GND"
+      },
+      {
+        "id": "1797737487747-pad",
+        "points": [
+          {
+            "id": 22,
+            "x": -8295.0704,
+            "y": -1530.5964
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$9",
+        "netName": "DC_HI"
+      },
+      {
+        "id": "1797737602894-pad",
+        "points": [
+          {
+            "id": 23,
+            "x": -8626.8674,
+            "y": -1199.5745
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$2",
+        "netName": "SMPS_OUTPUT_DC"
+      },
+      {
+        "id": "1797737605505-pad",
+        "points": [
+          {
+            "id": 24,
+            "x": -8496.6293,
+            "y": -1198.7993
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$4",
+        "netName": "SMPS_VDD"
+      },
+      {
+        "id": "1797737607206-pad",
+        "points": [
+          {
+            "id": 25,
+            "x": -8628.4179,
+            "y": -1152.2857
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$2",
+        "netName": "SMPS_OUTPUT_DC"
+      },
+      {
+        "id": "1797737608690-pad",
+        "points": [
+          {
+            "id": 26,
+            "x": -8498.1798,
+            "y": -1149.96
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$3",
+        "netName": "SMPS_FB_REF"
+      },
+      {
+        "id": "1797737610707-pad",
+        "points": [
+          {
+            "id": 27,
+            "x": -8631.5188,
+            "y": -1101.896
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$13",
+        "netName": "GND"
+      },
+      {
+        "id": "1797737612121-pad",
+        "points": [
+          {
+            "id": 28,
+            "x": -8499.7303,
+            "y": -1098.7951
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$2",
+        "netName": "SMPS_OUTPUT_DC"
+      },
+      {
+        "id": "1797737630928-pad",
+        "points": [
+          {
+            "id": 29,
+            "x": -8592.4145,
+            "y": -1015.6839
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$2",
+        "netName": "SMPS_OUTPUT_DC"
+      },
+      {
+        "id": "1797737632528-pad",
+        "points": [
+          {
+            "id": 30,
+            "x": -8597.7981,
+            "y": -943.2365
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 11,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$13",
+        "netName": "GND"
+      },
+      {
+        "id": "1797737634634-pad",
+        "points": [
+          {
+            "id": 31,
+            "x": -8478.2839,
+            "y": -1014.6072
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$1",
+        "netName": "VCC_5V"
+      },
+      {
+        "id": "1797737635748-pad",
+        "points": [
+          {
+            "id": 32,
+            "x": -8475.5922,
+            "y": -986.0746
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$13",
+        "netName": "GND"
+      },
+      {
+        "id": "1797737637411-pad",
+        "points": [
+          {
+            "id": 33,
+            "x": -8480.4373,
+            "y": -945.1598
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$2",
+        "netName": "SMPS_OUTPUT_DC"
+      },
+      {
+        "id": "1797737639516-pad",
+        "points": [
+          {
+            "id": 34,
+            "x": -8430.3706,
+            "y": -1014.6072
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$1",
+        "netName": "VCC_5V"
+      },
+      {
+        "id": "1797737641130-pad",
+        "points": [
+          {
+            "id": 35,
+            "x": -8433.0624,
+            "y": -948.3899
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$13",
+        "netName": "GND"
+      },
+      {
+        "id": "1797737646186-pad",
+        "points": [
+          {
+            "id": 36,
+            "x": -8366.3067,
+            "y": -1018.3757
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$1",
+        "netName": "VCC_5V"
+      },
+      {
+        "id": "1797737647742-pad",
+        "points": [
+          {
+            "id": 37,
+            "x": -8366.3067,
+            "y": -976.9226
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$13",
+        "netName": "GND"
+      },
+      {
+        "id": "1797737649605-pad",
+        "points": [
+          {
+            "id": 38,
+            "x": -8282.8622,
+            "y": -1026.451
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$13",
+        "netName": "GND"
+      },
+      {
+        "id": "1797737650756-pad",
+        "points": [
+          {
+            "id": 39,
+            "x": -8281.2471,
+            "y": -991.9965
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$1",
+        "netName": "VCC_5V"
+      },
+      {
+        "id": "1797737651977-pad",
+        "points": [
+          {
+            "id": 40,
+            "x": -8282.3238,
+            "y": -964.0022
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$16",
+        "netName": "RS485_A"
+      },
+      {
+        "id": "1797737653118-pad",
+        "points": [
+          {
+            "id": 41,
+            "x": -8282.8622,
+            "y": -925.2408
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$17",
+        "netName": "RS485_B"
+      },
+      {
+        "id": "1797737654247-pad",
+        "points": [
+          {
+            "id": 42,
+            "x": -8283.9389,
+            "y": -894.0164
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$2",
+        "netName": "SMPS_OUTPUT_DC"
+      },
+      {
+        "id": "1797737674124-pad",
+        "points": [
+          {
+            "id": 43,
+            "x": -8112.2064,
+            "y": -1393.2495
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$9",
+        "netName": "DC_HI"
+      },
+      {
+        "id": "1797737675482-pad",
+        "points": [
+          {
+            "id": 44,
+            "x": -7981.9683,
+            "y": -1396.0404
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$10",
+        "netName": "DC_LO"
+      },
+      {
+        "id": "1797737678068-pad",
+        "points": [
+          {
+            "id": 45,
+            "x": -7974.5262,
+            "y": -1170.9145
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$9",
+        "netName": "DC_HI"
+      },
+      {
+        "id": "1797737679703-pad",
+        "points": [
+          {
+            "id": 46,
+            "x": -7830.334,
+            "y": -1137.4247
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$11",
+        "netName": "DC_BUS_POS"
+      },
+      {
+        "id": "1797737681186-pad",
+        "points": [
+          {
+            "id": 47,
+            "x": -7714.05,
+            "y": -1384.8771
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$10",
+        "netName": "DC_LO"
+      },
+      {
+        "id": "1797737682323-pad",
+        "points": [
+          {
+            "id": 48,
+            "x": -7586.6027,
+            "y": -1383.9468
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$13",
+        "netName": "GND"
+      },
+      {
+        "id": "1797737685023-pad",
+        "points": [
+          {
+            "id": 49,
+            "x": -7662.885,
+            "y": -1130.9128
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$11",
+        "netName": "DC_BUS_POS"
+      },
+      {
+        "id": "1797737685875-pad",
+        "points": [
+          {
+            "id": 50,
+            "x": -7665.6758,
+            "y": -1071.3754
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$5",
+        "netName": "AC1_FUSED"
+      },
+      {
+        "id": "1797737687191-pad",
+        "points": [
+          {
+            "id": 51,
+            "x": -7661.0244,
+            "y": -1011.838
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$6",
+        "netName": "AC2_FUSED"
+      },
+      {
+        "id": "1797737688691-pad",
+        "points": [
+          {
+            "id": 52,
+            "x": -7665.6758,
+            "y": -936.4859
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$13",
+        "netName": "GND"
+      },
+      {
+        "id": "1797737706010-pad",
+        "points": [
+          {
+            "id": 53,
+            "x": -7586.6027,
+            "y": -876.9485
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$6",
+        "netName": "AC2_FUSED"
+      },
+      {
+        "id": "1797737707648-pad",
+        "points": [
+          {
+            "id": 54,
+            "x": -7519.6231,
+            "y": -862.0641
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$12",
+        "netName": "LINE3"
+      },
+      {
+        "id": "1797737710687-pad",
+        "points": [
+          {
+            "id": 55,
+            "x": -7577.2999,
+            "y": -1183.008
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$12",
+        "netName": "LINE3"
+      },
+      {
+        "id": "1797737711845-pad",
+        "points": [
+          {
+            "id": 56,
+            "x": -7595.9054,
+            "y": -1108.5863
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$5",
+        "netName": "AC1_FUSED"
+      },
+      {
+        "id": "1797737712986-pad",
+        "points": [
+          {
+            "id": 57,
+            "x": -7579.1605,
+            "y": -1049.9791
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$5",
+        "netName": "AC1_FUSED"
+      },
+      {
+        "id": "1797737713880-pad",
+        "points": [
+          {
+            "id": 58,
+            "x": -7593.1146,
+            "y": -986.7206
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$6",
+        "netName": "AC2_FUSED"
+      },
+      {
+        "id": "1797737715352-pad",
+        "points": [
+          {
+            "id": 59,
+            "x": -7518.6928,
+            "y": -1121.6101
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$5",
+        "netName": "AC1_FUSED"
+      },
+      {
+        "id": "1797737716437-pad",
+        "points": [
+          {
+            "id": 60,
+            "x": -7453.5737,
+            "y": -1114.1679
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$5",
+        "netName": "AC1_FUSED"
+      },
+      {
+        "id": "1797737717348-pad",
+        "points": [
+          {
+            "id": 61,
+            "x": -7526.135,
+            "y": -947.6492
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$6",
+        "netName": "AC2_FUSED"
+      },
+      {
+        "id": "1797737718186-pad",
+        "points": [
+          {
+            "id": 62,
+            "x": -7448.9224,
+            "y": -948.5794
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$6",
+        "netName": "AC2_FUSED"
+      },
+      {
+        "id": "1797737719627-pad",
+        "points": [
+          {
+            "id": 63,
+            "x": -7328.9173,
+            "y": -1117.889
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$8",
+        "netName": "LINE2"
+      },
+      {
+        "id": "1797737720549-pad",
+        "points": [
+          {
+            "id": 64,
+            "x": -7265.6588,
+            "y": -1112.3073
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$8",
+        "netName": "LINE2"
+      },
+      {
+        "id": "1797737721954-pad",
+        "points": [
+          {
+            "id": 65,
+            "x": -7319.6146,
+            "y": -951.3703
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$7",
+        "netName": "LINE1"
+      },
+      {
+        "id": "1797737722966-pad",
+        "points": [
+          {
+            "id": 66,
+            "x": -7253.5652,
+            "y": -948.5794
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$7",
+        "netName": "LINE1"
+      },
+      {
+        "id": "1797737724790-pad",
+        "points": [
+          {
+            "id": 67,
+            "x": -7148.4445,
+            "y": -947.6492
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$7",
+        "netName": "LINE1"
+      },
+      {
+        "id": "1797737725991-pad",
+        "points": [
+          {
+            "id": 68,
+            "x": -7083.3254,
+            "y": -944.8584
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$7",
+        "netName": "LINE1"
+      },
+      {
+        "id": "1797737727286-pad",
+        "points": [
+          {
+            "id": 69,
+            "x": -7151.2353,
+            "y": -1113.2376
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$8",
+        "netName": "LINE2"
+      },
+      {
+        "id": "1797737728246-pad",
+        "points": [
+          {
+            "id": 70,
+            "x": -7090.7676,
+            "y": -1113.2376
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$8",
+        "netName": "LINE2"
+      },
+      {
+        "id": "1797737730416-pad",
+        "points": [
+          {
+            "id": 71,
+            "x": -7155.8867,
+            "y": -1267.6628
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$12",
+        "netName": "LINE3"
+      },
+      {
+        "id": "1797737731413-pad",
+        "points": [
+          {
+            "id": 72,
+            "x": -7089.8373,
+            "y": -1271.3839
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$12",
+        "netName": "LINE3"
+      },
+      {
+        "id": "1797737734317-pad",
+        "points": [
+          {
+            "id": 73,
+            "x": -7090.7676,
+            "y": -1403.4825
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$13",
+        "netName": "GND"
+      },
+      {
+        "id": "1797737736220-pad",
+        "points": [
+          {
+            "id": 74,
+            "x": -7089.8373,
+            "y": -1314.1764
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$12",
+        "netName": "LINE3"
+      },
+      {
+        "id": "1797737738310-pad",
+        "points": [
+          {
+            "id": 75,
+            "x": -7215.4241,
+            "y": -1380.2257
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$12",
+        "netName": "LINE3"
+      },
+      {
+        "id": "1797737739365-pad",
+        "points": [
+          {
+            "id": 76,
+            "x": -7213.5635,
+            "y": -1458.3686
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$11",
+        "netName": "DC_BUS_POS"
+      },
+      {
+        "id": "1797737841550-pad",
+        "points": [
+          {
+            "id": 77,
+            "x": -7876.8475,
+            "y": -1558.838
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$9",
+        "netName": "DC_HI"
+      },
+      {
+        "id": "1797737843166-pad",
+        "points": [
+          {
+            "id": 78,
+            "x": -7815.4496,
+            "y": -1563.4894
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$10",
+        "netName": "DC_LO"
+      },
+      {
+        "id": "1797737845842-pad",
+        "points": [
+          {
+            "id": 79,
+            "x": -7421.0142,
+            "y": -1533.7207
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$10",
+        "netName": "DC_LO"
+      },
+      {
+        "id": "1797737847037-pad",
+        "points": [
+          {
+            "id": 80,
+            "x": -7421.9445,
+            "y": -1474.1832
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$13",
+        "netName": "GND"
+      },
+      {
+        "id": "1797737849462-pad",
+        "points": [
+          {
+            "id": 81,
+            "x": -7266.589,
+            "y": -1560.6986
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$10",
+        "netName": "DC_LO"
+      },
+      {
+        "id": "1797737850934-pad",
+        "points": [
+          {
+            "id": 82,
+            "x": -7204.2608,
+            "y": -1562.5591
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$10",
+        "netName": "DC_LO"
+      },
+      {
+        "id": "1797737888207-pad",
+        "points": [
+          {
+            "id": 83,
+            "x": -8118.7183,
+            "y": -880.6696
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$1",
+        "netName": "VCC_5V"
+      },
+      {
+        "id": "1797737889325-pad",
+        "points": [
+          {
+            "id": 84,
+            "x": -8083.3679,
+            "y": -880.6696
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$17",
+        "netName": "RS485_B"
+      },
+      {
+        "id": "1797737891482-pad",
+        "points": [
+          {
+            "id": 85,
+            "x": -8049.8781,
+            "y": -880.6696
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$16",
+        "netName": "RS485_A"
+      },
+      {
+        "id": "1797737892363-pad",
+        "points": [
+          {
+            "id": 86,
+            "x": -8017.3186,
+            "y": -880.6696
+          }
+        ],
+        "color": "#56B4E9",
+        "size": 10,
+        "type": "via",
+        "padType": "Pad",
+        "viaType": "Via",
+        "numericNetName": "N$13",
+        "netName": "GND"
+      },
+      {
+        "id": "1797737946089-trace",
+        "points": [
+          {
+            "id": 83,
+            "x": -8118.7183,
+            "y": -880.6696
+          },
+          {
+            "x": -8114.9972,
+            "y": -960.673
+          },
+          {
+            "x": -8140.1145,
+            "y": -989.5114
+          },
+          {
+            "id": 39,
+            "x": -8281.2471,
+            "y": -991.9965
+          },
+          {
+            "x": -8322.4479,
+            "y": -996.9536
+          },
+          {
+            "id": 36,
+            "x": -8366.3067,
+            "y": -1018.3757
+          },
+          {
+            "id": 34,
+            "x": -8430.3706,
+            "y": -1014.6072
+          },
+          {
+            "id": 31,
+            "x": -8478.2839,
+            "y": -1014.6072
+          }
+        ],
+        "color": "#F781BF",
+        "size": 8,
+        "layer": "bottom",
+        "type": "trace",
+        "numericNetName": "N$1",
+        "netName": "VCC_5V"
+      },
+      {
+        "id": "1797737971454-trace",
+        "points": [
+          {
+            "id": 28,
+            "x": -8499.7303,
+            "y": -1098.7951
+          },
+          {
+            "id": 29,
+            "x": -8592.4145,
+            "y": -1015.6839
+          },
+          {
+            "x": -8528.9683,
+            "y": -970.906
+          },
+          {
+            "x": -8508.5023,
+            "y": -902.9961
+          },
+          {
+            "id": 42,
+            "x": -8283.9389,
+            "y": -894.0164
+          }
+        ],
+        "color": "#F781BF",
+        "size": 8,
+        "layer": "bottom",
+        "type": "trace",
+        "numericNetName": "N$2",
+        "netName": "SMPS_OUTPUT_DC"
+      },
+      {
+        "id": "1797738041717-trace",
+        "points": [
+          {
+            "id": 18,
+            "x": -8499.7303,
+            "y": -1270.1202
+          },
+          {
+            "id": 20,
+            "x": -8439.2626,
+            "y": -1273.9963
+          }
+        ],
+        "color": "#F781BF",
+        "size": 8,
+        "layer": "bottom",
+        "type": "trace",
+        "numericNetName": "N$3",
+        "netName": "SMPS_FB_REF"
+      },
+      {
+        "id": "1797738047790-trace",
+        "points": [
+          {
+            "id": 16,
+            "x": -8500.5055,
+            "y": -1346.8676
+          },
+          {
+            "x": -8471.2915,
+            "y": -1360.69
+          },
+          {
+            "id": 12,
+            "x": -8463.2946,
+            "y": -1438.3444
+          }
+        ],
+        "color": "#F781BF",
+        "size": 8,
+        "layer": "bottom",
+        "type": "trace",
+        "numericNetName": "N$4",
+        "netName": "SMPS_VDD"
+      },
+      {
+        "id": "1797738066935-trace",
+        "points": [
+          {
+            "id": 50,
+            "x": -7665.6758,
+            "y": -1071.3754
+          },
+          {
+            "id": 57,
+            "x": -7579.1605,
+            "y": -1049.9791
+          },
+          {
+            "id": 56,
+            "x": -7595.9054,
+            "y": -1108.5863
+          },
+          {
+            "id": 59,
+            "x": -7518.6928,
+            "y": -1121.6101
+          },
+          {
+            "id": 60,
+            "x": -7453.5737,
+            "y": -1114.1679
+          }
+        ],
+        "color": "#F781BF",
+        "size": 8,
+        "layer": "bottom",
+        "type": "trace",
+        "numericNetName": "N$5",
+        "netName": "AC1_FUSED"
+      },
+      {
+        "id": "1797738109759-trace",
+        "points": [
+          {
+            "id": 51,
+            "x": -7661.0244,
+            "y": -1011.838
+          },
+          {
+            "id": 58,
+            "x": -7593.1146,
+            "y": -986.7206
+          },
+          {
+            "id": 53,
+            "x": -7586.6027,
+            "y": -876.9485
+          },
+          {
+            "x": -7556.8339,
+            "y": -954.161
+          },
+          {
+            "id": 61,
+            "x": -7526.135,
+            "y": -947.6492
+          },
+          {
+            "id": 62,
+            "x": -7448.9224,
+            "y": -948.5794
+          }
+        ],
+        "color": "#F781BF",
+        "size": 8,
+        "layer": "bottom",
+        "type": "trace",
+        "numericNetName": "N$6",
+        "netName": "AC2_FUSED"
+      },
+      {
+        "id": "1797738121604-trace",
+        "points": [
+          {
+            "id": 65,
+            "x": -7319.6146,
+            "y": -951.3703
+          },
+          {
+            "id": 66,
+            "x": -7253.5652,
+            "y": -948.5794
+          },
+          {
+            "id": 67,
+            "x": -7148.4445,
+            "y": -947.6492
+          },
+          {
+            "id": 68,
+            "x": -7083.3254,
+            "y": -944.8584
+          }
+        ],
+        "color": "#F781BF",
+        "size": 8,
+        "layer": "bottom",
+        "type": "trace",
+        "numericNetName": "N$7",
+        "netName": "LINE1"
+      },
+      {
+        "id": "1797738127127-trace",
+        "points": [
+          {
+            "id": 63,
+            "x": -7328.9173,
+            "y": -1117.889
+          },
+          {
+            "id": 64,
+            "x": -7265.6588,
+            "y": -1112.3073
+          },
+          {
+            "id": 69,
+            "x": -7151.2353,
+            "y": -1113.2376
+          },
+          {
+            "id": 70,
+            "x": -7090.7676,
+            "y": -1113.2376
+          }
+        ],
+        "color": "#F781BF",
+        "size": 8,
+        "layer": "bottom",
+        "type": "trace",
+        "numericNetName": "N$8",
+        "netName": "LINE2"
+      },
+      {
+        "id": "1797752360988-trace",
+        "points": [
+          {
+            "id": 43,
+            "x": -8112.2064,
+            "y": -1393.2495
+          },
+          {
+            "id": 45,
+            "x": -7974.5262,
+            "y": -1170.9145
+          }
+        ],
+        "color": "#AA4499",
+        "size": 8,
+        "layer": "top",
+        "type": "trace",
+        "numericNetName": "N$9",
+        "netName": "DC_HI"
+      },
+      {
+        "id": "1797752430873-trace",
+        "points": [
+          {
+            "id": 8,
+            "x": -8459.4185,
+            "y": -1536.7982
+          },
+          {
+            "x": -8453.3077,
+            "y": -1599.9235
+          },
+          {
+            "x": -8285.6917,
+            "y": -1593.8755
+          },
+          {
+            "x": -8257.1797,
+            "y": -1589.5555
+          },
+          {
+            "id": 22,
+            "x": -8295.0704,
+            "y": -1530.5964
+          }
+        ],
+        "color": "#AA4499",
+        "size": 8,
+        "layer": "top",
+        "type": "trace",
+        "numericNetName": "N$9",
+        "netName": "DC_HI"
+      },
+      {
+        "id": "1797752517262-trace",
+        "points": [
+          {
+            "id": 22,
+            "x": -8295.0704,
+            "y": -1530.5964
+          },
+          {
+            "x": -8232.5557,
+            "y": -1596.2515
+          },
+          {
+            "id": 77,
+            "x": -7876.8475,
+            "y": -1558.838
+          }
+        ],
+        "color": "#AA4499",
+        "size": 8,
+        "layer": "top",
+        "type": "trace",
+        "numericNetName": "N$9",
+        "netName": "DC_HI"
+      },
+      {
+        "id": "1797752591559-trace",
+        "points": [
+          {
+            "id": 79,
+            "x": -7421.0142,
+            "y": -1533.7207
+          },
+          {
+            "x": -7356.0277,
+            "y": -1562.9875
+          },
+          {
+            "id": 81,
+            "x": -7266.589,
+            "y": -1560.6986
+          }
+        ],
+        "color": "#AA4499",
+        "size": 8,
+        "layer": "top",
+        "type": "trace",
+        "numericNetName": "N$10",
+        "netName": "DC_LO"
+      },
+      {
+        "id": "1797752777413-trace",
+        "points": [
+          {
+            "id": 76,
+            "x": -7213.5635,
+            "y": -1458.3686
+          },
+          {
+            "x": -7309.3717,
+            "y": -1463.1955
+          },
+          {
+            "x": -7309.3717,
+            "y": -1294.7155
+          },
+          {
+            "x": -7666.2037,
+            "y": -1213.4995
+          },
+          {
+            "id": 49,
+            "x": -7662.885,
+            "y": -1130.9128
+          }
+        ],
+        "color": "#AA4499",
+        "size": 8,
+        "layer": "top",
+        "type": "trace",
+        "numericNetName": "N$11",
+        "netName": "DC_BUS_POS"
+      },
+      {
+        "id": "1797752875917-trace",
+        "points": [
+          {
+            "id": 54,
+            "x": -7519.6231,
+            "y": -862.0641
+          },
+          {
+            "x": -7396.6357,
+            "y": -873.5155
+          },
+          {
+            "x": -7397.4997,
+            "y": -1215.6595
+          },
+          {
+            "x": -7570.2997,
+            "y": -1213.0675
+          },
+          {
+            "id": 55,
+            "x": -7577.2999,
+            "y": -1183.008
+          }
+        ],
+        "color": "#AA4499",
+        "size": 8,
+        "layer": "top",
+        "type": "trace",
+        "numericNetName": "N$12",
+        "netName": "LINE3"
+      },
+      {
+        "id": "1797753020998-trace",
+        "points": [
+          {
+            "id": 72,
+            "x": -7089.8373,
+            "y": -1271.3839
+          },
+          {
+            "id": 71,
+            "x": -7155.8867,
+            "y": -1267.6628
+          },
+          {
+            "x": -7213.4677,
+            "y": -1212.6355
+          },
+          {
+            "x": -7568.5717,
+            "y": -1213.4995
+          },
+          {
+            "id": 55,
+            "x": -7577.2999,
+            "y": -1183.008
+          }
+        ],
+        "color": "#AA4499",
+        "size": 8,
+        "layer": "top",
+        "type": "trace",
+        "numericNetName": "N$12",
+        "netName": "LINE3"
+      },
+      {
+        "id": "1797753088440-trace",
+        "points": [
+          {
+            "id": 74,
+            "x": -7089.8373,
+            "y": -1314.1764
+          },
+          {
+            "id": 72,
+            "x": -7089.8373,
+            "y": -1271.3839
+          }
+        ],
+        "color": "#AA4499",
+        "size": 8,
+        "layer": "top",
+        "type": "trace",
+        "numericNetName": "N$12",
+        "netName": "LINE3"
+      },
+      {
+        "id": "1797753099607-trace",
+        "points": [
+          {
+            "id": 75,
+            "x": -7215.4241,
+            "y": -1380.2257
+          },
+          {
+            "id": 74,
+            "x": -7089.8373,
+            "y": -1314.1764
+          }
+        ],
+        "color": "#AA4499",
+        "size": 8,
+        "layer": "top",
+        "type": "trace",
+        "numericNetName": "N$12",
+        "netName": "LINE3"
+      },
+      {
+        "id": "1797753358586-trace",
+        "points": [
+          {
+            "id": 32,
+            "x": -8475.5922,
+            "y": -986.0746
+          },
+          {
+            "id": 35,
+            "x": -8433.0624,
+            "y": -948.3899
+          },
+          {
+            "id": 37,
+            "x": -8366.3067,
+            "y": -976.9226
+          }
+        ],
+        "color": "#F781BF",
+        "size": 8,
+        "layer": "bottom",
+        "type": "trace",
+        "numericNetName": "N$13",
+        "netName": "GND"
+      },
+      {
+        "id": "1797753656921-trace",
+        "points": [
+          {
+            "id": 24,
+            "x": -8496.6293,
+            "y": -1198.7993
+          },
+          {
+            "x": -8469.2027,
+            "y": -1230.6613
+          },
+          {
+            "x": -8466.7914,
+            "y": -1342.3833
+          },
+          {
+            "id": 16,
+            "x": -8500.5055,
+            "y": -1346.8676
+          }
+        ],
+        "color": "#AA4499",
+        "size": 8,
+        "layer": "top",
+        "type": "trace",
+        "numericNetName": "N$4",
+        "netName": "SMPS_VDD"
+      },
+      {
+        "id": "1797789474437-trace",
+        "points": [
+          {
+            "id": 13,
+            "x": -8556.3218,
+            "y": -1404.2344
+          },
+          {
+            "id": 15,
+            "x": -8556.3218,
+            "y": -1351.519
+          },
+          {
+            "id": 17,
+            "x": -8556.3218,
+            "y": -1273.2211
+          }
+        ],
+        "color": "#AA4499",
+        "size": 8,
+        "layer": "top",
+        "type": "trace",
+        "numericNetName": "N$14",
+        "netName": "SMPS_SOURCE_GND"
+      },
+      {
+        "id": "1797789729532-trace",
+        "points": [
+          {
+            "id": 33,
+            "x": -8480.4373,
+            "y": -945.1598
+          },
+          {
+            "x": -8456.3427,
+            "y": -899.5141
+          },
+          {
+            "id": 42,
+            "x": -8283.9389,
+            "y": -894.0164
+          }
+        ],
+        "color": "#F781BF",
+        "size": 8,
+        "layer": "bottom",
+        "type": "trace",
+        "numericNetName": "N$2",
+        "netName": "SMPS_OUTPUT_DC"
+      },
+      {
+        "id": "1797790729912-trace",
+        "points": [
+          {
+            "id": 78,
+            "x": -7815.4496,
+            "y": -1563.4894
+          },
+          {
+            "id": 81,
+            "x": -7266.589,
+            "y": -1560.6986
+          },
+          {
+            "id": 82,
+            "x": -7204.2608,
+            "y": -1562.5591
+          }
+        ],
+        "color": "#AA4499",
+        "size": 8,
+        "layer": "top",
+        "type": "trace",
+        "numericNetName": "N$10",
+        "netName": "DC_LO"
+      },
+      {
+        "id": "1797790785381-trace",
+        "points": [
+          {
+            "id": 27,
+            "x": -8631.5188,
+            "y": -1101.896
+          },
+          {
+            "id": 30,
+            "x": -8597.7981,
+            "y": -943.2365
+          }
+        ],
+        "color": "#AA4499",
+        "size": 8,
+        "layer": "top",
+        "type": "trace",
+        "numericNetName": "N$13",
+        "netName": "GND"
+      },
+      {
+        "id": "1797791747509-trace",
+        "points": [
+          {
+            "id": 44,
+            "x": -7981.9683,
+            "y": -1396.0404
+          },
+          {
+            "id": 47,
+            "x": -7714.05,
+            "y": -1384.8771
+          }
+        ],
+        "color": "#AA4499",
+        "size": 8,
+        "layer": "top",
+        "type": "trace",
+        "numericNetName": "N$10",
+        "netName": "DC_LO"
+      },
+      {
+        "id": "1797791785277-trace",
+        "points": [
+          {
+            "id": 43,
+            "x": -8112.2064,
+            "y": -1393.2495
+          },
+          {
+            "id": 77,
+            "x": -7876.8475,
+            "y": -1558.838
+          }
+        ],
+        "color": "#AA4499",
+        "size": 8,
+        "layer": "top",
+        "type": "trace",
+        "numericNetName": "N$9",
+        "netName": "DC_HI"
+      },
+      {
+        "id": "1797791953670-trace",
+        "points": [
+          {
+            "id": 78,
+            "x": -7815.4496,
+            "y": -1563.4894
+          },
+          {
+            "id": 47,
+            "x": -7714.05,
+            "y": -1384.8771
+          }
+        ],
+        "color": "#AA4499",
+        "size": 8,
+        "layer": "top",
+        "type": "trace",
+        "numericNetName": "N$10",
+        "netName": "DC_LO"
+      },
+      {
+        "id": "1797792111375-trace",
+        "points": [
+          {
+            "id": 86,
+            "x": -8017.3186,
+            "y": -880.6696
+          },
+          {
+            "x": -8014.8769,
+            "y": -1028.521
+          },
+          {
+            "id": 38,
+            "x": -8282.8622,
+            "y": -1026.451
+          }
+        ],
+        "color": "#AA4499",
+        "size": 8,
+        "layer": "top",
+        "type": "trace",
+        "numericNetName": "N$13",
+        "netName": "GND"
+      },
+      {
+        "id": "1797792177683-trace",
+        "points": [
+          {
+            "id": 38,
+            "x": -8282.8622,
+            "y": -1026.451
+          },
+          {
+            "x": -8352.1006,
+            "y": -1129.9465
+          },
+          {
+            "id": 21,
+            "x": -8394.2994,
+            "y": -1531.3716
+          }
+        ],
+        "color": "#F781BF",
+        "size": 8,
+        "layer": "bottom",
+        "type": "trace",
+        "numericNetName": "N$13",
+        "netName": "GND"
+      },
+      {
+        "id": "1797792239794-trace",
+        "points": [
+          {
+            "id": 26,
+            "x": -8498.1798,
+            "y": -1149.96
+          },
+          {
+            "x": -8443.8358,
+            "y": -1161.6016
+          },
+          {
+            "id": 20,
+            "x": -8439.2626,
+            "y": -1273.9963
+          }
+        ],
+        "color": "#AA4499",
+        "size": 8,
+        "layer": "top",
+        "type": "trace",
+        "numericNetName": "N$3",
+        "netName": "SMPS_FB_REF"
+      },
+      {
+        "id": "1797792264417-trace",
+        "points": [
+          {
+            "id": 25,
+            "x": -8628.4179,
+            "y": -1152.2857
+          },
+          {
+            "id": 23,
+            "x": -8626.8674,
+            "y": -1199.5745
+          },
+          {
+            "id": 4,
+            "x": -8618.34,
+            "y": -1287.1752
+          }
+        ],
+        "color": "#AA4499",
+        "size": 8,
+        "layer": "top",
+        "type": "trace",
+        "numericNetName": "N$2",
+        "netName": "SMPS_OUTPUT_DC"
+      },
+      {
+        "id": "1797792323011-trace",
+        "points": [
+          {
+            "id": 11,
+            "x": -8498.1798,
+            "y": -1440.6701
+          },
+          {
+            "id": 14,
+            "x": -8494.3037,
+            "y": -1404.2344
+          },
+          {
+            "id": 19,
+            "x": -8436.1617,
+            "y": -1398.0326
+          }
+        ],
+        "color": "#AA4499",
+        "size": 8,
+        "layer": "top",
+        "type": "trace",
+        "numericNetName": "N$15",
+        "netName": "SMPS_FB"
+      },
+      {
+        "id": "1797792572330-trace",
+        "points": [
+          {
+            "id": 40,
+            "x": -8282.3238,
+            "y": -964.0022
+          },
+          {
+            "x": -8062.6826,
+            "y": -966.8259
+          },
+          {
+            "x": -8049.1161,
+            "y": -951.9674
+          },
+          {
+            "id": 85,
+            "x": -8049.8781,
+            "y": -880.6696
+          }
+        ],
+        "color": "#AA4499",
+        "size": 8,
+        "layer": "top",
+        "type": "trace",
+        "numericNetName": "N$16",
+        "netName": "RS485_A"
+      },
+      {
+        "id": "1797792655346-trace",
+        "points": [
+          {
+            "id": 41,
+            "x": -8282.8622,
+            "y": -925.2408
+          },
+          {
+            "x": -8232.5864,
+            "y": -935.1708
+          },
+          {
+            "x": -8096.9217,
+            "y": -937.1089
+          },
+          {
+            "x": -8080.7712,
+            "y": -923.5424
+          },
+          {
+            "id": 84,
+            "x": -8083.3679,
+            "y": -880.6696
+          }
+        ],
+        "color": "#AA4499",
+        "size": 8,
+        "layer": "top",
+        "type": "trace",
+        "numericNetName": "N$17",
+        "netName": "RS485_B"
+      },
+      {
+        "id": "1797792728103-trace",
+        "points": [
+          {
+            "id": 30,
+            "x": -8597.7981,
+            "y": -943.2365
+          },
+          {
+            "x": -8598.5581,
+            "y": -822.9244
+          },
+          {
+            "x": -8014.5539,
+            "y": -819.6943
+          },
+          {
+            "id": 86,
+            "x": -8017.3186,
+            "y": -880.6696
+          }
+        ],
+        "color": "#AA4499",
+        "size": 8,
+        "layer": "top",
+        "type": "trace",
+        "numericNetName": "N$13",
+        "netName": "GND"
+      },
+      {
+        "id": "1797792854587-trace",
+        "points": [
+          {
+            "id": 86,
+            "x": -8017.3186,
+            "y": -880.6696
+          },
+          {
+            "id": 52,
+            "x": -7665.6758,
+            "y": -936.4859
+          }
+        ],
+        "color": "#AA4499",
+        "size": 8,
+        "layer": "top",
+        "type": "trace",
+        "numericNetName": "N$13",
+        "netName": "GND"
+      },
+      {
+        "id": "1797792968966-trace",
+        "points": [
+          {
+            "id": 73,
+            "x": -7090.7676,
+            "y": -1403.4825
+          },
+          {
+            "x": -7155.9902,
+            "y": -1505.77
+          },
+          {
+            "x": -7288.4248,
+            "y": -1504.4779
+          },
+          {
+            "x": -7353.027,
+            "y": -1470.2388
+          },
+          {
+            "id": 80,
+            "x": -7421.9445,
+            "y": -1474.1832
+          }
+        ],
+        "color": "#F781BF",
+        "size": 8,
+        "layer": "bottom",
+        "type": "trace",
+        "numericNetName": "N$13",
+        "netName": "GND"
+      },
+      {
+        "id": "1797792976477-trace",
+        "points": [
+          {
+            "id": 80,
+            "x": -7421.9445,
+            "y": -1474.1832
+          },
+          {
+            "id": 48,
+            "x": -7586.6027,
+            "y": -1383.9468
+          }
+        ],
+        "color": "#F781BF",
+        "size": 8,
+        "layer": "bottom",
+        "type": "trace",
+        "numericNetName": "N$13",
+        "netName": "GND"
+      },
+      {
+        "id": "1797793072586-trace",
+        "points": [
+          {
+            "id": 48,
+            "x": -7586.6027,
+            "y": -1383.9468
+          },
+          {
+            "x": -7596.5774,
+            "y": -1280.3082
+          },
+          {
+            "x": -7747.7466,
+            "y": -1281.6003
+          },
+          {
+            "x": -7750.9767,
+            "y": -939.2084
+          },
+          {
+            "id": 52,
+            "x": -7665.6758,
+            "y": -936.4859
+          }
+        ],
+        "color": "#F781BF",
+        "size": 8,
+        "layer": "bottom",
+        "type": "trace",
+        "numericNetName": "N$13",
+        "netName": "GND"
+      },
+      {
+        "id": "1797793865516-trace",
+        "points": [
+          {
+            "id": 3,
+            "x": -8614.4638,
+            "y": -1354.6199
+          },
+          {
+            "id": 9,
+            "x": -8558.6475,
+            "y": -1442.9958
+          },
+          {
+            "id": 10,
+            "x": -8529.1889,
+            "y": -1439.8948
+          },
+          {
+            "id": 13,
+            "x": -8556.3218,
+            "y": -1404.2344
+          }
+        ],
+        "color": "#AA4499",
+        "size": 8,
+        "layer": "top",
+        "type": "trace",
+        "numericNetName": "N$14",
+        "netName": "SMPS_SOURCE_GND"
+      },
+      {
+        "id": "1797793951927-via",
+        "points": [
+          {
+            "id": 96,
+            "x": -8604.1969,
+            "y": -1441.5924
+          }
+        ],
+        "color": "#2CA02C",
+        "size": 30,
+        "layer": "top",
+        "type": "via",
+        "viaType": "Via",
+        "numericNetName": "N$14",
+        "netName": "SMPS_SOURCE_GND"
+      },
+      {
+        "id": "1797793954562-via",
+        "points": [
+          {
+            "id": 97,
+            "x": -8600.1969,
+            "y": -1573.5924
+          }
+        ],
+        "color": "#2CA02C",
+        "size": 30,
+        "layer": "top",
+        "type": "via",
+        "viaType": "Via",
+        "numericNetName": "N$13",
+        "netName": "GND"
+      },
+      {
+        "id": "1797793993155-trace-autofinalize",
+        "points": [
+          {
+            "id": 3,
+            "x": -8614.4638,
+            "y": -1354.6199
+          },
+          {
+            "id": 96,
+            "x": -8604.1969,
+            "y": -1441.5924
+          }
+        ],
+        "color": "#AA4499",
+        "size": 8,
+        "layer": "top",
+        "type": "trace",
+        "numericNetName": "N$14",
+        "netName": "SMPS_SOURCE_GND"
+      },
+      {
+        "id": "1797794061792-trace",
+        "points": [
+          {
+            "id": 30,
+            "x": -8597.7981,
+            "y": -943.2365
+          },
+          {
+            "x": -8756.6969,
+            "y": -1343.5924
+          },
+          {
+            "id": 97,
+            "x": -8600.1969,
+            "y": -1573.5924
+          }
+        ],
+        "color": "#F781BF",
+        "size": 8,
+        "layer": "bottom",
+        "type": "trace",
+        "numericNetName": "N$13",
+        "netName": "GND"
+      },
+      {
+        "id": "1797794348276-trace",
+        "points": [
+          {
+            "id": 46,
+            "x": -7830.334,
+            "y": -1137.4247
+          },
+          {
+            "id": 49,
+            "x": -7662.885,
+            "y": -1130.9128
+          }
+        ],
+        "color": "#AA4499",
+        "size": 8,
+        "layer": "top",
+        "type": "trace",
+        "numericNetName": "N$11",
+        "netName": "DC_BUS_POS"
+      },
+      {
+        "id": "1797795091857-trace",
+        "points": [
+          {
+            "id": 28,
+            "x": -8499.7303,
+            "y": -1098.7951
+          },
+          {
+            "id": 25,
+            "x": -8628.4179,
+            "y": -1152.2857
+          }
+        ],
+        "color": "#AA4499",
+        "size": 8,
+        "layer": "top",
+        "type": "trace",
+        "numericNetName": "N$2",
+        "netName": "SMPS_OUTPUT_DC"
+      },
+      {
+        "id": "1797894219616-trace",
+        "points": [
+          {
+            "id": 32,
+            "x": -8475.5922,
+            "y": -986.0746
+          },
+          {
+            "id": 30,
+            "x": -8597.7981,
+            "y": -943.2365
+          }
+        ],
+        "color": "#AA4499",
+        "size": 8,
+        "layer": "top",
+        "type": "trace",
+        "numericNetName": "N$13",
+        "netName": "GND"
+      }
+    ],
+    "vias": [
+      {
+        "id": "1797737445765-pad",
+        "pointId": 3,
+        "x": -8614.4638,
+        "y": -1354.6199,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737447648-pad",
+        "pointId": 4,
+        "x": -8618.34,
+        "y": -1287.1752,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737450976-pad",
+        "pointId": 5,
+        "x": -8556.3218,
+        "y": -1539.8991,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737453101-pad",
+        "pointId": 6,
+        "x": -8523.7623,
+        "y": -1539.1239,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737455247-pad",
+        "pointId": 7,
+        "x": -8492.7532,
+        "y": -1539.1239,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737456780-pad",
+        "pointId": 8,
+        "x": -8459.4185,
+        "y": -1536.7982,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737458777-pad",
+        "pointId": 9,
+        "x": -8558.6475,
+        "y": -1442.9958,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737459807-pad",
+        "pointId": 10,
+        "x": -8529.1889,
+        "y": -1439.8948,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737460795-pad",
+        "pointId": 11,
+        "x": -8498.1798,
+        "y": -1440.6701,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737462256-pad",
+        "pointId": 12,
+        "x": -8463.2946,
+        "y": -1438.3444,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737470251-pad",
+        "pointId": 13,
+        "x": -8556.3218,
+        "y": -1404.2344,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737471573-pad",
+        "pointId": 14,
+        "x": -8494.3037,
+        "y": -1404.2344,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737473184-pad",
+        "pointId": 15,
+        "x": -8556.3218,
+        "y": -1351.519,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737474997-pad",
+        "pointId": 16,
+        "x": -8500.5055,
+        "y": -1346.8676,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737476792-pad",
+        "pointId": 17,
+        "x": -8556.3218,
+        "y": -1273.2211,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737478693-pad",
+        "pointId": 18,
+        "x": -8499.7303,
+        "y": -1270.1202,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737480119-pad",
+        "pointId": 19,
+        "x": -8436.1617,
+        "y": -1398.0326,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737482363-pad",
+        "pointId": 20,
+        "x": -8439.2626,
+        "y": -1273.9963,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737485773-pad",
+        "pointId": 21,
+        "x": -8394.2994,
+        "y": -1531.3716,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737487747-pad",
+        "pointId": 22,
+        "x": -8295.0704,
+        "y": -1530.5964,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737602894-pad",
+        "pointId": 23,
+        "x": -8626.8674,
+        "y": -1199.5745,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737605505-pad",
+        "pointId": 24,
+        "x": -8496.6293,
+        "y": -1198.7993,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737607206-pad",
+        "pointId": 25,
+        "x": -8628.4179,
+        "y": -1152.2857,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737608690-pad",
+        "pointId": 26,
+        "x": -8498.1798,
+        "y": -1149.96,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737610707-pad",
+        "pointId": 27,
+        "x": -8631.5188,
+        "y": -1101.896,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737612121-pad",
+        "pointId": 28,
+        "x": -8499.7303,
+        "y": -1098.7951,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737630928-pad",
+        "pointId": 29,
+        "x": -8592.4145,
+        "y": -1015.6839,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737632528-pad",
+        "pointId": 30,
+        "x": -8597.7981,
+        "y": -943.2365,
+        "size": 11,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737634634-pad",
+        "pointId": 31,
+        "x": -8478.2839,
+        "y": -1014.6072,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737635748-pad",
+        "pointId": 32,
+        "x": -8475.5922,
+        "y": -986.0746,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737637411-pad",
+        "pointId": 33,
+        "x": -8480.4373,
+        "y": -945.1598,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737639516-pad",
+        "pointId": 34,
+        "x": -8430.3706,
+        "y": -1014.6072,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737641130-pad",
+        "pointId": 35,
+        "x": -8433.0624,
+        "y": -948.3899,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737646186-pad",
+        "pointId": 36,
+        "x": -8366.3067,
+        "y": -1018.3757,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737647742-pad",
+        "pointId": 37,
+        "x": -8366.3067,
+        "y": -976.9226,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737649605-pad",
+        "pointId": 38,
+        "x": -8282.8622,
+        "y": -1026.451,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737650756-pad",
+        "pointId": 39,
+        "x": -8281.2471,
+        "y": -991.9965,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737651977-pad",
+        "pointId": 40,
+        "x": -8282.3238,
+        "y": -964.0022,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737653118-pad",
+        "pointId": 41,
+        "x": -8282.8622,
+        "y": -925.2408,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737654247-pad",
+        "pointId": 42,
+        "x": -8283.9389,
+        "y": -894.0164,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737674124-pad",
+        "pointId": 43,
+        "x": -8112.2064,
+        "y": -1393.2495,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737675482-pad",
+        "pointId": 44,
+        "x": -7981.9683,
+        "y": -1396.0404,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737678068-pad",
+        "pointId": 45,
+        "x": -7974.5262,
+        "y": -1170.9145,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737679703-pad",
+        "pointId": 46,
+        "x": -7830.334,
+        "y": -1137.4247,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737681186-pad",
+        "pointId": 47,
+        "x": -7714.05,
+        "y": -1384.8771,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737682323-pad",
+        "pointId": 48,
+        "x": -7586.6027,
+        "y": -1383.9468,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737685023-pad",
+        "pointId": 49,
+        "x": -7662.885,
+        "y": -1130.9128,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737685875-pad",
+        "pointId": 50,
+        "x": -7665.6758,
+        "y": -1071.3754,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737687191-pad",
+        "pointId": 51,
+        "x": -7661.0244,
+        "y": -1011.838,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737688691-pad",
+        "pointId": 52,
+        "x": -7665.6758,
+        "y": -936.4859,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737706010-pad",
+        "pointId": 53,
+        "x": -7586.6027,
+        "y": -876.9485,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737707648-pad",
+        "pointId": 54,
+        "x": -7519.6231,
+        "y": -862.0641,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737710687-pad",
+        "pointId": 55,
+        "x": -7577.2999,
+        "y": -1183.008,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737711845-pad",
+        "pointId": 56,
+        "x": -7595.9054,
+        "y": -1108.5863,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737712986-pad",
+        "pointId": 57,
+        "x": -7579.1605,
+        "y": -1049.9791,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737713880-pad",
+        "pointId": 58,
+        "x": -7593.1146,
+        "y": -986.7206,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737715352-pad",
+        "pointId": 59,
+        "x": -7518.6928,
+        "y": -1121.6101,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737716437-pad",
+        "pointId": 60,
+        "x": -7453.5737,
+        "y": -1114.1679,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737717348-pad",
+        "pointId": 61,
+        "x": -7526.135,
+        "y": -947.6492,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737718186-pad",
+        "pointId": 62,
+        "x": -7448.9224,
+        "y": -948.5794,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737719627-pad",
+        "pointId": 63,
+        "x": -7328.9173,
+        "y": -1117.889,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737720549-pad",
+        "pointId": 64,
+        "x": -7265.6588,
+        "y": -1112.3073,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737721954-pad",
+        "pointId": 65,
+        "x": -7319.6146,
+        "y": -951.3703,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737722966-pad",
+        "pointId": 66,
+        "x": -7253.5652,
+        "y": -948.5794,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737724790-pad",
+        "pointId": 67,
+        "x": -7148.4445,
+        "y": -947.6492,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737725991-pad",
+        "pointId": 68,
+        "x": -7083.3254,
+        "y": -944.8584,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737727286-pad",
+        "pointId": 69,
+        "x": -7151.2353,
+        "y": -1113.2376,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737728246-pad",
+        "pointId": 70,
+        "x": -7090.7676,
+        "y": -1113.2376,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737730416-pad",
+        "pointId": 71,
+        "x": -7155.8867,
+        "y": -1267.6628,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737731413-pad",
+        "pointId": 72,
+        "x": -7089.8373,
+        "y": -1271.3839,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737734317-pad",
+        "pointId": 73,
+        "x": -7090.7676,
+        "y": -1403.4825,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737736220-pad",
+        "pointId": 74,
+        "x": -7089.8373,
+        "y": -1314.1764,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737738310-pad",
+        "pointId": 75,
+        "x": -7215.4241,
+        "y": -1380.2257,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737739365-pad",
+        "pointId": 76,
+        "x": -7213.5635,
+        "y": -1458.3686,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737841550-pad",
+        "pointId": 77,
+        "x": -7876.8475,
+        "y": -1558.838,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737843166-pad",
+        "pointId": 78,
+        "x": -7815.4496,
+        "y": -1563.4894,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737845842-pad",
+        "pointId": 79,
+        "x": -7421.0142,
+        "y": -1533.7207,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737847037-pad",
+        "pointId": 80,
+        "x": -7421.9445,
+        "y": -1474.1832,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737849462-pad",
+        "pointId": 81,
+        "x": -7266.589,
+        "y": -1560.6986,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737850934-pad",
+        "pointId": 82,
+        "x": -7204.2608,
+        "y": -1562.5591,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737888207-pad",
+        "pointId": 83,
+        "x": -8118.7183,
+        "y": -880.6696,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737889325-pad",
+        "pointId": 84,
+        "x": -8083.3679,
+        "y": -880.6696,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737891482-pad",
+        "pointId": 85,
+        "x": -8049.8781,
+        "y": -880.6696,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797737892363-pad",
+        "pointId": 86,
+        "x": -8017.3186,
+        "y": -880.6696,
+        "size": 10,
+        "color": "#56B4E9"
+      },
+      {
+        "id": "1797793951927-via",
+        "pointId": 96,
+        "x": -8604.1969,
+        "y": -1441.5924,
+        "size": 30,
+        "color": "#2CA02C"
+      },
+      {
+        "id": "1797793954562-via",
+        "pointId": 97,
+        "x": -8600.1969,
+        "y": -1573.5924,
+        "size": 30,
+        "color": "#2CA02C"
+      }
+    ],
+    "tracesTop": [
+      {
+        "id": "1797752360988-trace",
+        "startPointId": 43,
+        "endPointId": 45,
+        "x1": -8112.2064,
+        "y1": -1393.2495,
+        "x2": -7974.5262,
+        "y2": -1170.9145,
+        "size": 8,
+        "color": "#AA4499"
+      },
+      {
+        "id": "1797752430873-trace",
+        "startPointId": 8,
+        "x1": -8459.4185,
+        "y1": -1536.7982,
+        "x2": -8453.3077,
+        "y2": -1599.9235,
+        "size": 8,
+        "color": "#AA4499"
+      },
+      {
+        "id": "1797752430873-trace",
+        "x1": -8453.3077,
+        "y1": -1599.9235,
+        "x2": -8285.6917,
+        "y2": -1593.8755,
+        "size": 8,
+        "color": "#AA4499"
+      },
+      {
+        "id": "1797752430873-trace",
+        "x1": -8285.6917,
+        "y1": -1593.8755,
+        "x2": -8257.1797,
+        "y2": -1589.5555,
+        "size": 8,
+        "color": "#AA4499"
+      },
+      {
+        "id": "1797752430873-trace",
+        "endPointId": 22,
+        "x1": -8257.1797,
+        "y1": -1589.5555,
+        "x2": -8295.0704,
+        "y2": -1530.5964,
+        "size": 8,
+        "color": "#AA4499"
+      },
+      {
+        "id": "1797752517262-trace",
+        "startPointId": 22,
+        "x1": -8295.0704,
+        "y1": -1530.5964,
+        "x2": -8232.5557,
+        "y2": -1596.2515,
+        "size": 8,
+        "color": "#AA4499"
+      },
+      {
+        "id": "1797752517262-trace",
+        "endPointId": 77,
+        "x1": -8232.5557,
+        "y1": -1596.2515,
+        "x2": -7876.8475,
+        "y2": -1558.838,
+        "size": 8,
+        "color": "#AA4499"
+      },
+      {
+        "id": "1797752591559-trace",
+        "startPointId": 79,
+        "x1": -7421.0142,
+        "y1": -1533.7207,
+        "x2": -7356.0277,
+        "y2": -1562.9875,
+        "size": 8,
+        "color": "#AA4499"
+      },
+      {
+        "id": "1797752591559-trace",
+        "endPointId": 81,
+        "x1": -7356.0277,
+        "y1": -1562.9875,
+        "x2": -7266.589,
+        "y2": -1560.6986,
+        "size": 8,
+        "color": "#AA4499"
+      },
+      {
+        "id": "1797752777413-trace",
+        "startPointId": 76,
+        "x1": -7213.5635,
+        "y1": -1458.3686,
+        "x2": -7309.3717,
+        "y2": -1463.1955,
+        "size": 8,
+        "color": "#AA4499"
+      },
+      {
+        "id": "1797752777413-trace",
+        "x1": -7309.3717,
+        "y1": -1463.1955,
+        "x2": -7309.3717,
+        "y2": -1294.7155,
+        "size": 8,
+        "color": "#AA4499"
+      },
+      {
+        "id": "1797752777413-trace",
+        "x1": -7309.3717,
+        "y1": -1294.7155,
+        "x2": -7666.2037,
+        "y2": -1213.4995,
+        "size": 8,
+        "color": "#AA4499"
+      },
+      {
+        "id": "1797752777413-trace",
+        "endPointId": 49,
+        "x1": -7666.2037,
+        "y1": -1213.4995,
+        "x2": -7662.885,
+        "y2": -1130.9128,
+        "size": 8,
+        "color": "#AA4499"
+      },
+      {
+        "id": "1797752875917-trace",
+        "startPointId": 54,
+        "x1": -7519.6231,
+        "y1": -862.0641,
+        "x2": -7396.6357,
+        "y2": -873.5155,
+        "size": 8,
+        "color": "#AA4499"
+      },
+      {
+        "id": "1797752875917-trace",
+        "x1": -7396.6357,
+        "y1": -873.5155,
+        "x2": -7397.4997,
+        "y2": -1215.6595,
+        "size": 8,
+        "color": "#AA4499"
+      },
+      {
+        "id": "1797752875917-trace",
+        "x1": -7397.4997,
+        "y1": -1215.6595,
+        "x2": -7570.2997,
+        "y2": -1213.0675,
+        "size": 8,
+        "color": "#AA4499"
+      },
+      {
+        "id": "1797752875917-trace",
+        "endPointId": 55,
+        "x1": -7570.2997,
+        "y1": -1213.0675,
+        "x2": -7577.2999,
+        "y2": -1183.008,
+        "size": 8,
+        "color": "#AA4499"
+      },
+      {
+        "id": "1797753020998-trace",
+        "startPointId": 72,
+        "endPointId": 71,
+        "x1": -7089.8373,
+        "y1": -1271.3839,
+        "x2": -7155.8867,
+        "y2": -1267.6628,
+        "size": 8,
+        "color": "#AA4499"
+      },
+      {
+        "id": "1797753020998-trace",
+        "startPointId": 71,
+        "x1": -7155.8867,
+        "y1": -1267.6628,
+        "x2": -7213.4677,
+        "y2": -1212.6355,
+        "size": 8,
+        "color": "#AA4499"
+      },
+      {
+        "id": "1797753020998-trace",
+        "x1": -7213.4677,
+        "y1": -1212.6355,
+        "x2": -7568.5717,
+        "y2": -1213.4995,
+        "size": 8,
+        "color": "#AA4499"
+      },
+      {
+        "id": "1797753020998-trace",
+        "endPointId": 55,
+        "x1": -7568.5717,
+        "y1": -1213.4995,
+        "x2": -7577.2999,
+        "y2": -1183.008,
+        "size": 8,
+        "color": "#AA4499"
+      },
+      {
+        "id": "1797753088440-trace",
+        "startPointId": 74,
+        "endPointId": 72,
+        "x1": -7089.8373,
+        "y1": -1314.1764,
+        "x2": -7089.8373,
+        "y2": -1271.3839,
+        "size": 8,
+        "color": "#AA4499"
+      },
+      {
+        "id": "1797753099607-trace",
+        "startPointId": 75,
+        "endPointId": 74,
+        "x1": -7215.4241,
+        "y1": -1380.2257,
+        "x2": -7089.8373,
+        "y2": -1314.1764,
+        "size": 8,
+        "color": "#AA4499"
+      },
+      {
+        "id": "1797753656921-trace",
+        "startPointId": 24,
+        "x1": -8496.6293,
+        "y1": -1198.7993,
+        "x2": -8469.2027,
+        "y2": -1230.6613,
+        "size": 8,
+        "color": "#AA4499"
+      },
+      {
+        "id": "1797753656921-trace",
+        "x1": -8469.2027,
+        "y1": -1230.6613,
+        "x2": -8466.7914,
+        "y2": -1342.3833,
+        "size": 8,
+        "color": "#AA4499"
+      },
+      {
+        "id": "1797753656921-trace",
+        "endPointId": 16,
+        "x1": -8466.7914,
+        "y1": -1342.3833,
+        "x2": -8500.5055,
+        "y2": -1346.8676,
+        "size": 8,
+        "color": "#AA4499"
+      },
+      {
+        "id": "1797789474437-trace",
+        "startPointId": 13,
+        "endPointId": 15,
+        "x1": -8556.3218,
+        "y1": -1404.2344,
+        "x2": -8556.3218,
+        "y2": -1351.519,
+        "size": 8,
+        "color": "#AA4499"
+      },
+      {
+        "id": "1797789474437-trace",
+        "startPointId": 15,
+        "endPointId": 17,
+        "x1": -8556.3218,
+        "y1": -1351.519,
+        "x2": -8556.3218,
+        "y2": -1273.2211,
+        "size": 8,
+        "color": "#AA4499"
+      },
+      {
+        "id": "1797790729912-trace",
+        "startPointId": 78,
+        "endPointId": 81,
+        "x1": -7815.4496,
+        "y1": -1563.4894,
+        "x2": -7266.589,
+        "y2": -1560.6986,
+        "size": 8,
+        "color": "#AA4499"
+      },
+      {
+        "id": "1797790729912-trace",
+        "startPointId": 81,
+        "endPointId": 82,
+        "x1": -7266.589,
+        "y1": -1560.6986,
+        "x2": -7204.2608,
+        "y2": -1562.5591,
+        "size": 8,
+        "color": "#AA4499"
+      },
+      {
+        "id": "1797790785381-trace",
+        "startPointId": 27,
+        "endPointId": 30,
+        "x1": -8631.5188,
+        "y1": -1101.896,
+        "x2": -8597.7981,
+        "y2": -943.2365,
+        "size": 8,
+        "color": "#AA4499"
+      },
+      {
+        "id": "1797791747509-trace",
+        "startPointId": 44,
+        "endPointId": 47,
+        "x1": -7981.9683,
+        "y1": -1396.0404,
+        "x2": -7714.05,
+        "y2": -1384.8771,
+        "size": 8,
+        "color": "#AA4499"
+      },
+      {
+        "id": "1797791785277-trace",
+        "startPointId": 43,
+        "endPointId": 77,
+        "x1": -8112.2064,
+        "y1": -1393.2495,
+        "x2": -7876.8475,
+        "y2": -1558.838,
+        "size": 8,
+        "color": "#AA4499"
+      },
+      {
+        "id": "1797791953670-trace",
+        "startPointId": 78,
+        "endPointId": 47,
+        "x1": -7815.4496,
+        "y1": -1563.4894,
+        "x2": -7714.05,
+        "y2": -1384.8771,
+        "size": 8,
+        "color": "#AA4499"
+      },
+      {
+        "id": "1797792111375-trace",
+        "startPointId": 86,
+        "x1": -8017.3186,
+        "y1": -880.6696,
+        "x2": -8014.8769,
+        "y2": -1028.521,
+        "size": 8,
+        "color": "#AA4499"
+      },
+      {
+        "id": "1797792111375-trace",
+        "endPointId": 38,
+        "x1": -8014.8769,
+        "y1": -1028.521,
+        "x2": -8282.8622,
+        "y2": -1026.451,
+        "size": 8,
+        "color": "#AA4499"
+      },
+      {
+        "id": "1797792239794-trace",
+        "startPointId": 26,
+        "x1": -8498.1798,
+        "y1": -1149.96,
+        "x2": -8443.8358,
+        "y2": -1161.6016,
+        "size": 8,
+        "color": "#AA4499"
+      },
+      {
+        "id": "1797792239794-trace",
+        "endPointId": 20,
+        "x1": -8443.8358,
+        "y1": -1161.6016,
+        "x2": -8439.2626,
+        "y2": -1273.9963,
+        "size": 8,
+        "color": "#AA4499"
+      },
+      {
+        "id": "1797792264417-trace",
+        "startPointId": 25,
+        "endPointId": 23,
+        "x1": -8628.4179,
+        "y1": -1152.2857,
+        "x2": -8626.8674,
+        "y2": -1199.5745,
+        "size": 8,
+        "color": "#AA4499"
+      },
+      {
+        "id": "1797792264417-trace",
+        "startPointId": 23,
+        "endPointId": 4,
+        "x1": -8626.8674,
+        "y1": -1199.5745,
+        "x2": -8618.34,
+        "y2": -1287.1752,
+        "size": 8,
+        "color": "#AA4499"
+      },
+      {
+        "id": "1797792323011-trace",
+        "startPointId": 11,
+        "endPointId": 14,
+        "x1": -8498.1798,
+        "y1": -1440.6701,
+        "x2": -8494.3037,
+        "y2": -1404.2344,
+        "size": 8,
+        "color": "#AA4499"
+      },
+      {
+        "id": "1797792323011-trace",
+        "startPointId": 14,
+        "endPointId": 19,
+        "x1": -8494.3037,
+        "y1": -1404.2344,
+        "x2": -8436.1617,
+        "y2": -1398.0326,
+        "size": 8,
+        "color": "#AA4499"
+      },
+      {
+        "id": "1797792572330-trace",
+        "startPointId": 40,
+        "x1": -8282.3238,
+        "y1": -964.0022,
+        "x2": -8062.6826,
+        "y2": -966.8259,
+        "size": 8,
+        "color": "#AA4499"
+      },
+      {
+        "id": "1797792572330-trace",
+        "x1": -8062.6826,
+        "y1": -966.8259,
+        "x2": -8049.1161,
+        "y2": -951.9674,
+        "size": 8,
+        "color": "#AA4499"
+      },
+      {
+        "id": "1797792572330-trace",
+        "endPointId": 85,
+        "x1": -8049.1161,
+        "y1": -951.9674,
+        "x2": -8049.8781,
+        "y2": -880.6696,
+        "size": 8,
+        "color": "#AA4499"
+      },
+      {
+        "id": "1797792655346-trace",
+        "startPointId": 41,
+        "x1": -8282.8622,
+        "y1": -925.2408,
+        "x2": -8232.5864,
+        "y2": -935.1708,
+        "size": 8,
+        "color": "#AA4499"
+      },
+      {
+        "id": "1797792655346-trace",
+        "x1": -8232.5864,
+        "y1": -935.1708,
+        "x2": -8096.9217,
+        "y2": -937.1089,
+        "size": 8,
+        "color": "#AA4499"
+      },
+      {
+        "id": "1797792655346-trace",
+        "x1": -8096.9217,
+        "y1": -937.1089,
+        "x2": -8080.7712,
+        "y2": -923.5424,
+        "size": 8,
+        "color": "#AA4499"
+      },
+      {
+        "id": "1797792655346-trace",
+        "endPointId": 84,
+        "x1": -8080.7712,
+        "y1": -923.5424,
+        "x2": -8083.3679,
+        "y2": -880.6696,
+        "size": 8,
+        "color": "#AA4499"
+      },
+      {
+        "id": "1797792728103-trace",
+        "startPointId": 30,
+        "x1": -8597.7981,
+        "y1": -943.2365,
+        "x2": -8598.5581,
+        "y2": -822.9244,
+        "size": 8,
+        "color": "#AA4499"
+      },
+      {
+        "id": "1797792728103-trace",
+        "x1": -8598.5581,
+        "y1": -822.9244,
+        "x2": -8014.5539,
+        "y2": -819.6943,
+        "size": 8,
+        "color": "#AA4499"
+      },
+      {
+        "id": "1797792728103-trace",
+        "endPointId": 86,
+        "x1": -8014.5539,
+        "y1": -819.6943,
+        "x2": -8017.3186,
+        "y2": -880.6696,
+        "size": 8,
+        "color": "#AA4499"
+      },
+      {
+        "id": "1797792854587-trace",
+        "startPointId": 86,
+        "endPointId": 52,
+        "x1": -8017.3186,
+        "y1": -880.6696,
+        "x2": -7665.6758,
+        "y2": -936.4859,
+        "size": 8,
+        "color": "#AA4499"
+      },
+      {
+        "id": "1797793865516-trace",
+        "startPointId": 3,
+        "endPointId": 9,
+        "x1": -8614.4638,
+        "y1": -1354.6199,
+        "x2": -8558.6475,
+        "y2": -1442.9958,
+        "size": 8,
+        "color": "#AA4499"
+      },
+      {
+        "id": "1797793865516-trace",
+        "startPointId": 9,
+        "endPointId": 10,
+        "x1": -8558.6475,
+        "y1": -1442.9958,
+        "x2": -8529.1889,
+        "y2": -1439.8948,
+        "size": 8,
+        "color": "#AA4499"
+      },
+      {
+        "id": "1797793865516-trace",
+        "startPointId": 10,
+        "endPointId": 13,
+        "x1": -8529.1889,
+        "y1": -1439.8948,
+        "x2": -8556.3218,
+        "y2": -1404.2344,
+        "size": 8,
+        "color": "#AA4499"
+      },
+      {
+        "id": "1797793993155-trace-autofinalize",
+        "startPointId": 3,
+        "endPointId": 96,
+        "x1": -8614.4638,
+        "y1": -1354.6199,
+        "x2": -8604.1969,
+        "y2": -1441.5924,
+        "size": 8,
+        "color": "#AA4499"
+      },
+      {
+        "id": "1797794348276-trace",
+        "startPointId": 46,
+        "endPointId": 49,
+        "x1": -7830.334,
+        "y1": -1137.4247,
+        "x2": -7662.885,
+        "y2": -1130.9128,
+        "size": 8,
+        "color": "#AA4499"
+      },
+      {
+        "id": "1797795091857-trace",
+        "startPointId": 28,
+        "endPointId": 25,
+        "x1": -8499.7303,
+        "y1": -1098.7951,
+        "x2": -8628.4179,
+        "y2": -1152.2857,
+        "size": 8,
+        "color": "#AA4499"
+      },
+      {
+        "id": "1797894219616-trace",
+        "startPointId": 32,
+        "endPointId": 30,
+        "x1": -8475.5922,
+        "y1": -986.0746,
+        "x2": -8597.7981,
+        "y2": -943.2365,
+        "size": 8,
+        "color": "#AA4499"
+      }
+    ],
+    "tracesBottom": [
+      {
+        "id": "1797737946089-trace",
+        "startPointId": 83,
+        "x1": -8118.7183,
+        "y1": -880.6696,
+        "x2": -8114.9972,
+        "y2": -960.673,
+        "size": 8,
+        "color": "#F781BF"
+      },
+      {
+        "id": "1797737946089-trace",
+        "x1": -8114.9972,
+        "y1": -960.673,
+        "x2": -8140.1145,
+        "y2": -989.5114,
+        "size": 8,
+        "color": "#F781BF"
+      },
+      {
+        "id": "1797737946089-trace",
+        "endPointId": 39,
+        "x1": -8140.1145,
+        "y1": -989.5114,
+        "x2": -8281.2471,
+        "y2": -991.9965,
+        "size": 8,
+        "color": "#F781BF"
+      },
+      {
+        "id": "1797737946089-trace",
+        "startPointId": 39,
+        "x1": -8281.2471,
+        "y1": -991.9965,
+        "x2": -8322.4479,
+        "y2": -996.9536,
+        "size": 8,
+        "color": "#F781BF"
+      },
+      {
+        "id": "1797737946089-trace",
+        "endPointId": 36,
+        "x1": -8322.4479,
+        "y1": -996.9536,
+        "x2": -8366.3067,
+        "y2": -1018.3757,
+        "size": 8,
+        "color": "#F781BF"
+      },
+      {
+        "id": "1797737946089-trace",
+        "startPointId": 36,
+        "endPointId": 34,
+        "x1": -8366.3067,
+        "y1": -1018.3757,
+        "x2": -8430.3706,
+        "y2": -1014.6072,
+        "size": 8,
+        "color": "#F781BF"
+      },
+      {
+        "id": "1797737946089-trace",
+        "startPointId": 34,
+        "endPointId": 31,
+        "x1": -8430.3706,
+        "y1": -1014.6072,
+        "x2": -8478.2839,
+        "y2": -1014.6072,
+        "size": 8,
+        "color": "#F781BF"
+      },
+      {
+        "id": "1797737971454-trace",
+        "startPointId": 28,
+        "endPointId": 29,
+        "x1": -8499.7303,
+        "y1": -1098.7951,
+        "x2": -8592.4145,
+        "y2": -1015.6839,
+        "size": 8,
+        "color": "#F781BF"
+      },
+      {
+        "id": "1797737971454-trace",
+        "startPointId": 29,
+        "x1": -8592.4145,
+        "y1": -1015.6839,
+        "x2": -8528.9683,
+        "y2": -970.906,
+        "size": 8,
+        "color": "#F781BF"
+      },
+      {
+        "id": "1797737971454-trace",
+        "x1": -8528.9683,
+        "y1": -970.906,
+        "x2": -8508.5023,
+        "y2": -902.9961,
+        "size": 8,
+        "color": "#F781BF"
+      },
+      {
+        "id": "1797737971454-trace",
+        "endPointId": 42,
+        "x1": -8508.5023,
+        "y1": -902.9961,
+        "x2": -8283.9389,
+        "y2": -894.0164,
+        "size": 8,
+        "color": "#F781BF"
+      },
+      {
+        "id": "1797738041717-trace",
+        "startPointId": 18,
+        "endPointId": 20,
+        "x1": -8499.7303,
+        "y1": -1270.1202,
+        "x2": -8439.2626,
+        "y2": -1273.9963,
+        "size": 8,
+        "color": "#F781BF"
+      },
+      {
+        "id": "1797738047790-trace",
+        "startPointId": 16,
+        "x1": -8500.5055,
+        "y1": -1346.8676,
+        "x2": -8471.2915,
+        "y2": -1360.69,
+        "size": 8,
+        "color": "#F781BF"
+      },
+      {
+        "id": "1797738047790-trace",
+        "endPointId": 12,
+        "x1": -8471.2915,
+        "y1": -1360.69,
+        "x2": -8463.2946,
+        "y2": -1438.3444,
+        "size": 8,
+        "color": "#F781BF"
+      },
+      {
+        "id": "1797738066935-trace",
+        "startPointId": 50,
+        "endPointId": 57,
+        "x1": -7665.6758,
+        "y1": -1071.3754,
+        "x2": -7579.1605,
+        "y2": -1049.9791,
+        "size": 8,
+        "color": "#F781BF"
+      },
+      {
+        "id": "1797738066935-trace",
+        "startPointId": 57,
+        "endPointId": 56,
+        "x1": -7579.1605,
+        "y1": -1049.9791,
+        "x2": -7595.9054,
+        "y2": -1108.5863,
+        "size": 8,
+        "color": "#F781BF"
+      },
+      {
+        "id": "1797738066935-trace",
+        "startPointId": 56,
+        "endPointId": 59,
+        "x1": -7595.9054,
+        "y1": -1108.5863,
+        "x2": -7518.6928,
+        "y2": -1121.6101,
+        "size": 8,
+        "color": "#F781BF"
+      },
+      {
+        "id": "1797738066935-trace",
+        "startPointId": 59,
+        "endPointId": 60,
+        "x1": -7518.6928,
+        "y1": -1121.6101,
+        "x2": -7453.5737,
+        "y2": -1114.1679,
+        "size": 8,
+        "color": "#F781BF"
+      },
+      {
+        "id": "1797738109759-trace",
+        "startPointId": 51,
+        "endPointId": 58,
+        "x1": -7661.0244,
+        "y1": -1011.838,
+        "x2": -7593.1146,
+        "y2": -986.7206,
+        "size": 8,
+        "color": "#F781BF"
+      },
+      {
+        "id": "1797738109759-trace",
+        "startPointId": 58,
+        "endPointId": 53,
+        "x1": -7593.1146,
+        "y1": -986.7206,
+        "x2": -7586.6027,
+        "y2": -876.9485,
+        "size": 8,
+        "color": "#F781BF"
+      },
+      {
+        "id": "1797738109759-trace",
+        "startPointId": 53,
+        "x1": -7586.6027,
+        "y1": -876.9485,
+        "x2": -7556.8339,
+        "y2": -954.161,
+        "size": 8,
+        "color": "#F781BF"
+      },
+      {
+        "id": "1797738109759-trace",
+        "endPointId": 61,
+        "x1": -7556.8339,
+        "y1": -954.161,
+        "x2": -7526.135,
+        "y2": -947.6492,
+        "size": 8,
+        "color": "#F781BF"
+      },
+      {
+        "id": "1797738109759-trace",
+        "startPointId": 61,
+        "endPointId": 62,
+        "x1": -7526.135,
+        "y1": -947.6492,
+        "x2": -7448.9224,
+        "y2": -948.5794,
+        "size": 8,
+        "color": "#F781BF"
+      },
+      {
+        "id": "1797738121604-trace",
+        "startPointId": 65,
+        "endPointId": 66,
+        "x1": -7319.6146,
+        "y1": -951.3703,
+        "x2": -7253.5652,
+        "y2": -948.5794,
+        "size": 8,
+        "color": "#F781BF"
+      },
+      {
+        "id": "1797738121604-trace",
+        "startPointId": 66,
+        "endPointId": 67,
+        "x1": -7253.5652,
+        "y1": -948.5794,
+        "x2": -7148.4445,
+        "y2": -947.6492,
+        "size": 8,
+        "color": "#F781BF"
+      },
+      {
+        "id": "1797738121604-trace",
+        "startPointId": 67,
+        "endPointId": 68,
+        "x1": -7148.4445,
+        "y1": -947.6492,
+        "x2": -7083.3254,
+        "y2": -944.8584,
+        "size": 8,
+        "color": "#F781BF"
+      },
+      {
+        "id": "1797738127127-trace",
+        "startPointId": 63,
+        "endPointId": 64,
+        "x1": -7328.9173,
+        "y1": -1117.889,
+        "x2": -7265.6588,
+        "y2": -1112.3073,
+        "size": 8,
+        "color": "#F781BF"
+      },
+      {
+        "id": "1797738127127-trace",
+        "startPointId": 64,
+        "endPointId": 69,
+        "x1": -7265.6588,
+        "y1": -1112.3073,
+        "x2": -7151.2353,
+        "y2": -1113.2376,
+        "size": 8,
+        "color": "#F781BF"
+      },
+      {
+        "id": "1797738127127-trace",
+        "startPointId": 69,
+        "endPointId": 70,
+        "x1": -7151.2353,
+        "y1": -1113.2376,
+        "x2": -7090.7676,
+        "y2": -1113.2376,
+        "size": 8,
+        "color": "#F781BF"
+      },
+      {
+        "id": "1797753358586-trace",
+        "startPointId": 32,
+        "endPointId": 35,
+        "x1": -8475.5922,
+        "y1": -986.0746,
+        "x2": -8433.0624,
+        "y2": -948.3899,
+        "size": 8,
+        "color": "#F781BF"
+      },
+      {
+        "id": "1797753358586-trace",
+        "startPointId": 35,
+        "endPointId": 37,
+        "x1": -8433.0624,
+        "y1": -948.3899,
+        "x2": -8366.3067,
+        "y2": -976.9226,
+        "size": 8,
+        "color": "#F781BF"
+      },
+      {
+        "id": "1797789729532-trace",
+        "startPointId": 33,
+        "x1": -8480.4373,
+        "y1": -945.1598,
+        "x2": -8456.3427,
+        "y2": -899.5141,
+        "size": 8,
+        "color": "#F781BF"
+      },
+      {
+        "id": "1797789729532-trace",
+        "endPointId": 42,
+        "x1": -8456.3427,
+        "y1": -899.5141,
+        "x2": -8283.9389,
+        "y2": -894.0164,
+        "size": 8,
+        "color": "#F781BF"
+      },
+      {
+        "id": "1797792177683-trace",
+        "startPointId": 38,
+        "x1": -8282.8622,
+        "y1": -1026.451,
+        "x2": -8352.1006,
+        "y2": -1129.9465,
+        "size": 8,
+        "color": "#F781BF"
+      },
+      {
+        "id": "1797792177683-trace",
+        "endPointId": 21,
+        "x1": -8352.1006,
+        "y1": -1129.9465,
+        "x2": -8394.2994,
+        "y2": -1531.3716,
+        "size": 8,
+        "color": "#F781BF"
+      },
+      {
+        "id": "1797792968966-trace",
+        "startPointId": 73,
+        "x1": -7090.7676,
+        "y1": -1403.4825,
+        "x2": -7155.9902,
+        "y2": -1505.77,
+        "size": 8,
+        "color": "#F781BF"
+      },
+      {
+        "id": "1797792968966-trace",
+        "x1": -7155.9902,
+        "y1": -1505.77,
+        "x2": -7288.4248,
+        "y2": -1504.4779,
+        "size": 8,
+        "color": "#F781BF"
+      },
+      {
+        "id": "1797792968966-trace",
+        "x1": -7288.4248,
+        "y1": -1504.4779,
+        "x2": -7353.027,
+        "y2": -1470.2388,
+        "size": 8,
+        "color": "#F781BF"
+      },
+      {
+        "id": "1797792968966-trace",
+        "endPointId": 80,
+        "x1": -7353.027,
+        "y1": -1470.2388,
+        "x2": -7421.9445,
+        "y2": -1474.1832,
+        "size": 8,
+        "color": "#F781BF"
+      },
+      {
+        "id": "1797792976477-trace",
+        "startPointId": 80,
+        "endPointId": 48,
+        "x1": -7421.9445,
+        "y1": -1474.1832,
+        "x2": -7586.6027,
+        "y2": -1383.9468,
+        "size": 8,
+        "color": "#F781BF"
+      },
+      {
+        "id": "1797793072586-trace",
+        "startPointId": 48,
+        "x1": -7586.6027,
+        "y1": -1383.9468,
+        "x2": -7596.5774,
+        "y2": -1280.3082,
+        "size": 8,
+        "color": "#F781BF"
+      },
+      {
+        "id": "1797793072586-trace",
+        "x1": -7596.5774,
+        "y1": -1280.3082,
+        "x2": -7747.7466,
+        "y2": -1281.6003,
+        "size": 8,
+        "color": "#F781BF"
+      },
+      {
+        "id": "1797793072586-trace",
+        "x1": -7747.7466,
+        "y1": -1281.6003,
+        "x2": -7750.9767,
+        "y2": -939.2084,
+        "size": 8,
+        "color": "#F781BF"
+      },
+      {
+        "id": "1797793072586-trace",
+        "endPointId": 52,
+        "x1": -7750.9767,
+        "y1": -939.2084,
+        "x2": -7665.6758,
+        "y2": -936.4859,
+        "size": 8,
+        "color": "#F781BF"
+      },
+      {
+        "id": "1797794061792-trace",
+        "startPointId": 30,
+        "x1": -8597.7981,
+        "y1": -943.2365,
+        "x2": -8756.6969,
+        "y2": -1343.5924,
+        "size": 8,
+        "color": "#F781BF"
+      },
+      {
+        "id": "1797794061792-trace",
+        "endPointId": 97,
+        "x1": -8756.6969,
+        "y1": -1343.5924,
+        "x2": -8600.1969,
+        "y2": -1573.5924,
+        "size": 8,
+        "color": "#F781BF"
+      }
+    ],
+    "componentsTop": [
+      {
+        "id": "comp-1797733519182-j6grbl81g",
+        "componentType": "Capacitor",
+        "designator": "C2",
+        "layer": "top",
+        "x": -8078.436,
+        "y": -1431.4551,
+        "color": "#6A3D9A",
+        "size": 35,
+        "pinCount": 2,
+        "pinConnections": [
+          "44",
+          "43"
+        ],
+        "notes": null,
+        "orientation": 0,
+        "flipX": false,
+        "flipY": false,
+        "componentDefinitionKey": "Capacitors:Electrolytic",
+        "capacitorType": "Electrolytic",
+        "polarized": true,
+        "capacitanceUnit": "uF",
+        "voltageUnit": "V",
+        "tolerance": "+/-20%",
+        "esrUnit": "Ohm",
+        "rippleUnit": "mA",
+        "leakageCurrentUnit": "uA",
+        "abbreviation": "C",
+        "capacitance": "1000",
+        "voltage": "200",
+        "pinPolarities": [
+          "-",
+          "+"
+        ]
+      },
+      {
+        "id": "comp-1797733520876-j7hld8hj1",
+        "componentType": "Capacitor",
+        "designator": "C1",
+        "layer": "top",
+        "x": -7592.3249,
+        "y": -1424.5106,
+        "color": "#6A3D9A",
+        "size": 35,
+        "pinCount": 2,
+        "pinConnections": [
+          "47",
+          "48"
+        ],
+        "notes": null,
+        "orientation": 0,
+        "flipX": false,
+        "flipY": false,
+        "componentDefinitionKey": "Capacitors:Electrolytic",
+        "capacitorType": "Electrolytic",
+        "polarized": true,
+        "capacitanceUnit": "uF",
+        "voltageUnit": "V",
+        "tolerance": "+/-20%",
+        "esrUnit": "Ohm",
+        "rippleUnit": "mA",
+        "leakageCurrentUnit": "uA",
+        "abbreviation": "C",
+        "capacitance": "1000",
+        "voltage": "200",
+        "pinPolarities": [
+          "+",
+          "-"
+        ]
+      },
+      {
+        "id": "comp-1797733523624-knnho96w1",
+        "componentType": "Capacitor",
+        "designator": "C8",
+        "layer": "top",
+        "x": -8534.4546,
+        "y": -1357.381,
+        "color": "#6A3D9A",
+        "size": 35,
+        "pinCount": 2,
+        "pinConnections": [
+          "15",
+          "16"
+        ],
+        "notes": null,
+        "orientation": 0,
+        "flipX": false,
+        "flipY": false,
+        "componentDefinitionKey": "Capacitors:Electrolytic",
+        "capacitorType": "Electrolytic",
+        "polarized": true,
+        "capacitanceUnit": "uF",
+        "voltageUnit": "V",
+        "tolerance": "+/-20%",
+        "esrUnit": "Ohm",
+        "rippleUnit": "mA",
+        "leakageCurrentUnit": "uA",
+        "abbreviation": "C",
+        "capacitance": "4.7",
+        "voltage": "50",
+        "pinPolarities": [
+          "-",
+          "+"
+        ]
+      },
+      {
+        "id": "comp-1797733524742-fav5zs4sb",
+        "componentType": "Capacitor",
+        "designator": "C9",
+        "layer": "top",
+        "x": -8532.1397,
+        "y": -1269.418,
+        "color": "#6A3D9A",
+        "size": 35,
+        "pinCount": 2,
+        "pinConnections": [
+          "17",
+          "18"
+        ],
+        "notes": null,
+        "orientation": 0,
+        "flipX": false,
+        "flipY": false,
+        "componentDefinitionKey": "Capacitors:Electrolytic",
+        "capacitorType": "Electrolytic",
+        "polarized": true,
+        "capacitanceUnit": "uF",
+        "voltageUnit": "V",
+        "tolerance": "+/-20%",
+        "esrUnit": "Ohm",
+        "rippleUnit": "mA",
+        "leakageCurrentUnit": "uA",
+        "abbreviation": "C",
+        "capacitance": "0.47",
+        "voltage": "50",
+        "pinPolarities": [
+          "-",
+          "+"
+        ]
+      },
+      {
+        "id": "comp-1797733527694-qqsd63dhu",
+        "componentType": "Capacitor",
+        "designator": "C4",
+        "layer": "top",
+        "x": -8627.0472,
+        "y": -970.8069,
+        "color": "#6A3D9A",
+        "size": 35,
+        "pinCount": 2,
+        "pinConnections": [
+          "29",
+          "30"
+        ],
+        "notes": null,
+        "orientation": 0,
+        "flipX": false,
+        "flipY": false,
+        "componentDefinitionKey": "Capacitors:Electrolytic",
+        "capacitorType": "Electrolytic",
+        "polarized": true,
+        "capacitanceUnit": "uF",
+        "voltageUnit": "V",
+        "tolerance": "+/-20%",
+        "esrUnit": "Ohm",
+        "rippleUnit": "mA",
+        "leakageCurrentUnit": "uA",
+        "abbreviation": "C",
+        "capacitance": "470h",
+        "voltage": "35",
+        "pinPolarities": [
+          "+",
+          "-"
+        ]
+      },
+      {
+        "id": "comp-1797733529861-yf4atthis",
+        "componentType": "Capacitor",
+        "designator": "C6",
+        "layer": "top",
+        "x": -8377.0472,
+        "y": -993.9551,
+        "color": "#6A3D9A",
+        "size": 35,
+        "pinCount": 2,
+        "pinConnections": [
+          "36",
+          "37"
+        ],
+        "notes": null,
+        "orientation": 0,
+        "flipX": false,
+        "flipY": false,
+        "componentDefinitionKey": "Capacitors:Electrolytic",
+        "capacitorType": "Electrolytic",
+        "polarized": true,
+        "capacitanceUnit": "uF",
+        "voltageUnit": "V",
+        "tolerance": "+/-20%",
+        "esrUnit": "Ohm",
+        "rippleUnit": "mA",
+        "leakageCurrentUnit": "uA",
+        "abbreviation": "C",
+        "capacitance": "100",
+        "voltage": "25",
+        "pinPolarities": [
+          "+",
+          "-"
+        ]
+      },
+      {
+        "id": "comp-1797733544970-u87pw85jy",
+        "componentType": "Diode",
+        "designator": "BR1",
+        "layer": "top",
+        "x": -7622.4175,
+        "y": -1026.3625,
+        "color": "#6A3D9A",
+        "size": 35,
+        "pinCount": 4,
+        "pinConnections": [
+          "49",
+          "50",
+          "51",
+          "52"
+        ],
+        "notes": null,
+        "orientation": 0,
+        "flipX": false,
+        "flipY": false,
+        "componentDefinitionKey": "Diodes:Bridge Rectifier",
+        "diodeType": "BridgeRectifier",
+        "polarized": true,
+        "pinNames": [
+          "DC+ (+)",
+          "AC1 (~)",
+          "AC2 (~)",
+          "DC- (-)"
+        ],
+        "vrrmUnit": "V",
+        "ifAvgUnit": "A",
+        "vfUnit": "V",
+        "ifsmUnit": "A",
+        "irUnit": "uA",
+        "abbreviation": "B",
+        "pinPolarities": [
+          "+",
+          "",
+          "",
+          "-"
+        ]
+      },
+      {
+        "id": "comp-1797733556770-1hm9t0mf5",
+        "componentType": "Diode",
+        "designator": "D3",
+        "layer": "top",
+        "x": -8601.5842,
+        "y": -1503.2143,
+        "color": "#6A3D9A",
+        "size": 35,
+        "pinCount": 2,
+        "pinConnections": [
+          "96",
+          "97"
+        ],
+        "notes": null,
+        "orientation": 0,
+        "flipX": false,
+        "flipY": false,
+        "componentDefinitionKey": "Diodes:Standard",
+        "diodeType": "Standard",
+        "polarized": true,
+        "voltageUnit": "V",
+        "currentUnit": "A",
+        "abbreviation": "D",
+        "manufacturer": "Panjit",
+        "partNumber": "ER108",
+        "voltage": "800",
+        "current": "1",
+        "pinPolarities": [
+          "-",
+          "+"
+        ]
+      },
+      {
+        "id": "comp-1797733559483-ye1u2t799",
+        "componentType": "Diode",
+        "designator": "D5",
+        "layer": "top",
+        "x": -8555.2879,
+        "y": -1199.9736,
+        "color": "#6A3D9A",
+        "size": 35,
+        "pinCount": 2,
+        "pinConnections": [
+          "23",
+          "24"
+        ],
+        "notes": null,
+        "orientation": 0,
+        "flipX": false,
+        "flipY": false,
+        "componentDefinitionKey": "Diodes:Standard",
+        "diodeType": "Standard",
+        "polarized": true,
+        "voltageUnit": "V",
+        "currentUnit": "A",
+        "abbreviation": "D",
+        "pinPolarities": [
+          "+",
+          "-"
+        ]
+      },
+      {
+        "id": "comp-1797733560872-udelhlozn",
+        "componentType": "Diode",
+        "designator": "D4",
+        "layer": "top",
+        "x": -8559.9175,
+        "y": -1142.1032,
+        "color": "#6A3D9A",
+        "size": 35,
+        "pinCount": 2,
+        "pinConnections": [
+          "25",
+          "26"
+        ],
+        "notes": null,
+        "orientation": 0,
+        "flipX": false,
+        "flipY": false,
+        "componentDefinitionKey": "Diodes:Standard",
+        "diodeType": "Standard",
+        "polarized": true,
+        "voltageUnit": "V",
+        "currentUnit": "A",
+        "abbreviation": "D",
+        "pinPolarities": [
+          "+",
+          "-"
+        ]
+      },
+      {
+        "id": "comp-1797733563503-odckgy3s0",
+        "componentType": "Diode",
+        "designator": "D1",
+        "layer": "top",
+        "x": -7194.1768,
+        "y": -1373.5847,
+        "color": "#6A3D9A",
+        "size": 35,
+        "pinCount": 2,
+        "pinConnections": [
+          "76",
+          "75"
+        ],
+        "notes": null,
+        "orientation": 0,
+        "flipX": false,
+        "flipY": false,
+        "componentDefinitionKey": "Diodes:Standard",
+        "diodeType": "Standard",
+        "polarized": true,
+        "voltageUnit": "V",
+        "currentUnit": "A",
+        "abbreviation": "D",
+        "partNumber": "10A10",
+        "voltage": "1000",
+        "current": "10",
+        "pinPolarities": [
+          "-",
+          "+"
+        ]
+      },
+      {
+        "id": "comp-1797733565024-7ar72jzec",
+        "componentType": "Diode",
+        "designator": "D2",
+        "layer": "top",
+        "x": -7069.1768,
+        "y": -1410.6217,
+        "color": "#6A3D9A",
+        "size": 35,
+        "pinCount": 2,
+        "pinConnections": [
+          "74",
+          "73"
+        ],
+        "notes": null,
+        "orientation": 0,
+        "flipX": false,
+        "flipY": false,
+        "componentDefinitionKey": "Diodes:Standard",
+        "diodeType": "Standard",
+        "polarized": true,
+        "voltageUnit": "V",
+        "currentUnit": "A",
+        "abbreviation": "D",
+        "partNumber": "10A10",
+        "voltage": "1000",
+        "current": "10",
+        "pinPolarities": [
+          "-",
+          "+"
+        ]
+      },
+      {
+        "id": "comp-1797733588004-jm40zpidj",
+        "componentType": "PowerEnergy",
+        "designator": "F1",
+        "layer": "top",
+        "x": -7381.6768,
+        "y": -1118.9551,
+        "color": "#6A3D9A",
+        "size": 35,
+        "pinCount": 2,
+        "pinConnections": [
+          "60",
+          "63"
+        ],
+        "notes": null,
+        "orientation": 0,
+        "flipX": false,
+        "flipY": false,
+        "description": "",
+        "componentDefinitionKey": "Power & Energy:Fuse",
+        "powerType": "Fuse",
+        "currentUnit": "A",
+        "voltageUnit": "V",
+        "fuseType": "Fast-blow",
+        "abbreviation": "B"
+      },
+      {
+        "id": "comp-1797733591065-upuqmic3d",
+        "componentType": "PowerEnergy",
+        "designator": "F2",
+        "layer": "top",
+        "x": -7379.362,
+        "y": -945.344,
+        "color": "#6A3D9A",
+        "size": 35,
+        "pinCount": 2,
+        "pinConnections": [
+          "62",
+          "65"
+        ],
+        "notes": null,
+        "orientation": 0,
+        "flipX": false,
+        "flipY": false,
+        "description": "",
+        "componentDefinitionKey": "Power & Energy:Fuse",
+        "powerType": "Fuse",
+        "currentUnit": "A",
+        "voltageUnit": "V",
+        "fuseType": "Fast-blow",
+        "abbreviation": "B"
+      },
+      {
+        "id": "comp-1797733618393-yggrwwq0c",
+        "componentType": "IntegratedCircuit",
+        "designator": "U1",
+        "layer": "top",
+        "x": -8469.9509,
+        "y": -1516.8403,
+        "color": "#6A3D9A",
+        "size": 35,
+        "pinCount": 8,
+        "pinConnections": [
+          "9",
+          "10",
+          "11",
+          "12",
+          "8",
+          "7",
+          "6",
+          "5"
+        ],
+        "pinPolarities": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "notes": "The VIPer22A combines a dedicated current mode PWM controller with a high voltage Power MOSFET on the same silicon chip. It operates at a fixed 60 kHz switching frequency with a wide VDD operating voltage range from 9V to 38V. It features auxiliary undervoltage lockout with hysteresis, high voltage start up current source, and integrated protections including overtemperature, overcurrent, and overvoltage with auto-restart.",
+        "orientation": 0,
+        "flipX": false,
+        "flipY": false,
+        "description": "Low power off-line SMPS primary switcher combining a dedicated current mode PWM controller with a high voltage Power MOSFET",
+        "componentDefinitionKey": "Semiconductors:Integrated Circuit",
+        "semiconductorType": "IntegratedCircuit",
+        "pinNames": [
+          "SOURCE",
+          "SOURCE",
+          "FB",
+          "VDD",
+          "DRAIN",
+          "DRAIN",
+          "DRAIN",
+          "DRAIN"
+        ],
+        "abbreviation": "U",
+        "manufacturer": "STMicroelectronics",
+        "partNumber": "VIPer22ADIPs",
+        "packageType": "DIP",
+        "icType": "Voltage Regulator",
+        "operatingTemperature": "-40°C to +150°C",
+        "mountingType": "Through Hole",
+        "datasheetFileName": "datasheets/VIPER22A.pdf",
+        "pinData": [
+          {
+            "name": "SOURCE",
+            "type": "ground"
+          },
+          {
+            "name": "SOURCE",
+            "type": "ground"
+          },
+          {
+            "name": "FB",
+            "type": "input"
+          },
+          {
+            "name": "VDD",
+            "type": "power"
+          },
+          {
+            "name": "DRAIN",
+            "type": "output"
+          },
+          {
+            "name": "DRAIN",
+            "type": "output"
+          },
+          {
+            "name": "DRAIN",
+            "type": "output"
+          },
+          {
+            "name": "DRAIN",
+            "type": "output"
+          }
+        ],
+        "datasheet": "",
+        "originalComponent": {
+          "id": "comp-1797733618393-yggrwwq0c",
+          "componentType": "IntegratedCircuit",
+          "designator": "U1",
+          "layer": "top",
+          "x": -593.9856,
+          "y": -306.2955,
+          "color": "#6A3D9A",
+          "size": 35,
+          "pinCount": 0,
+          "pinConnections": [],
+          "notes": null,
+          "orientation": 0,
+          "flipX": false,
+          "flipY": false,
+          "componentDefinitionKey": "Semiconductors:Integrated Circuit",
+          "semiconductorType": "IntegratedCircuit",
+          "pinNames": [],
+          "abbreviation": "U"
+        }
+      },
+      {
+        "id": "comp-1797733629288-atv2353fe",
+        "componentType": "Diode",
+        "designator": "ZN1",
+        "layer": "top",
+        "x": -8437.2323,
+        "y": -1331.918,
+        "color": "#6A3D9A",
+        "size": 35,
+        "pinCount": 2,
+        "pinConnections": [
+          "19",
+          "20"
+        ],
+        "notes": null,
+        "orientation": 0,
+        "flipX": false,
+        "flipY": false,
+        "componentDefinitionKey": "Diodes:Zener",
+        "diodeType": "Zener",
+        "polarized": true,
+        "voltageUnit": "V",
+        "currentUnit": "mA",
+        "powerUnit": "W",
+        "abbreviation": "Z",
+        "pinPolarities": [
+          "+",
+          "-"
+        ]
+      },
+      {
+        "id": "comp-1797733632508-d7vbpr6yd",
+        "componentType": "Diode",
+        "designator": "ZN2",
+        "layer": "top",
+        "x": -8562.2323,
+        "y": -1100.4366,
+        "color": "#6A3D9A",
+        "size": 35,
+        "pinCount": 2,
+        "pinConnections": [
+          "27",
+          "28"
+        ],
+        "notes": null,
+        "orientation": 0,
+        "flipX": false,
+        "flipY": false,
+        "componentDefinitionKey": "Diodes:Zener",
+        "diodeType": "Zener",
+        "polarized": true,
+        "voltageUnit": "V",
+        "currentUnit": "mA",
+        "powerUnit": "W",
+        "abbreviation": "Z",
+        "pinPolarities": [
+          "+",
+          "-"
+        ]
+      },
+      {
+        "id": "comp-1797733655259-e2ldmp8qm",
+        "componentType": "Capacitor",
+        "designator": "C7",
+        "layer": "top",
+        "x": -8529.8249,
+        "y": -1401.3625,
+        "color": "#6A3D9A",
+        "size": 35,
+        "pinCount": 2,
+        "pinConnections": [
+          "13",
+          "14"
+        ],
+        "notes": null,
+        "orientation": 0,
+        "flipX": false,
+        "flipY": false,
+        "componentDefinitionKey": "Capacitors:General",
+        "capacitorType": "General",
+        "capacitanceUnit": "nF",
+        "voltageUnit": "V",
+        "abbreviation": "C",
+        "capacitance": "2.2",
+        "tolerance": "+/-10%",
+        "dielectric": "Ceramic"
+      },
+      {
+        "id": "comp-1797733662878-2zxiqgyoz",
+        "componentType": "Capacitor",
+        "designator": "C5",
+        "layer": "top",
+        "x": -8432.6027,
+        "y": -973.1217,
+        "color": "#6A3D9A",
+        "size": 35,
+        "pinCount": 2,
+        "pinConnections": [
+          "34",
+          "35"
+        ],
+        "notes": null,
+        "orientation": 0,
+        "flipX": false,
+        "flipY": false,
+        "componentDefinitionKey": "Capacitors:General",
+        "capacitorType": "General",
+        "capacitanceUnit": "uF",
+        "voltageUnit": "V",
+        "abbreviation": "C",
+        "capacitance": "0.1",
+        "tolerance": "+/-10%",
+        "dielectric": "Ceramic"
+      },
+      {
+        "id": "comp-1797733943942-o6ukex6q7",
+        "componentType": "Connector",
+        "designator": "CN1",
+        "layer": "top",
+        "x": -8356.4641,
+        "y": -1519.3787,
+        "color": "#6A3D9A",
+        "size": 35,
+        "pinCount": 2,
+        "pinConnections": [
+          "21",
+          "22"
+        ],
+        "notes": null,
+        "orientation": 0,
+        "flipX": false,
+        "flipY": false,
+        "componentDefinitionKey": "Connectors & Switches:Connector",
+        "connectorType": "Connector",
+        "pinNames": [
+          "",
+          ""
+        ],
+        "gender": "N/A",
+        "abbreviation": "C",
+        "mountingType": "Through-hole"
+      },
+      {
+        "id": "comp-1797733948256-oztzn00nt",
+        "componentType": "Connector",
+        "designator": "CN2",
+        "layer": "top",
+        "x": -8282.4641,
+        "y": -960.3787,
+        "color": "#6A3D9A",
+        "size": 35,
+        "pinCount": 5,
+        "pinConnections": [
+          "38",
+          "39",
+          "40",
+          "41",
+          "42"
+        ],
+        "notes": null,
+        "orientation": 0,
+        "flipX": false,
+        "flipY": false,
+        "componentDefinitionKey": "Connectors & Switches:Connector",
+        "connectorType": "Connector",
+        "pinNames": [
+          "GND",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "gender": "Male",
+        "abbreviation": "C",
+        "pinData": [
+          {
+            "name": "GND"
+          },
+          {
+            "name": ""
+          },
+          {
+            "name": ""
+          },
+          {
+            "name": ""
+          },
+          {
+            "name": ""
+          }
+        ]
+      },
+      {
+        "id": "comp-1797733951158-pd6djxkzd",
+        "componentType": "Connector",
+        "designator": "RS-485",
+        "layer": "top",
+        "x": -8067.4641,
+        "y": -873.3787,
+        "color": "#6A3D9A",
+        "size": 35,
+        "pinCount": 4,
+        "pinConnections": [
+          "83",
+          "84",
+          "85",
+          "86"
+        ],
+        "notes": null,
+        "orientation": 0,
+        "flipX": false,
+        "flipY": false,
+        "componentDefinitionKey": "Connectors & Switches:Connector",
+        "connectorType": "Connector",
+        "pinNames": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "gender": "Male",
+        "abbreviation": "R",
+        "mountingType": "Through-hole"
+      },
+      {
+        "id": "comp-1797734031242-jzky2p2ir",
+        "componentType": "Resistor",
+        "designator": "DNR1",
+        "layer": "top",
+        "x": -7573.4641,
+        "y": -1155.8787,
+        "color": "#6A3D9A",
+        "size": 35,
+        "pinCount": 2,
+        "pinConnections": [
+          "55",
+          "56"
+        ],
+        "notes": null,
+        "orientation": 0,
+        "flipX": false,
+        "flipY": false,
+        "componentDefinitionKey": "Resistors:Varistor",
+        "resistorType": "Variable",
+        "vrType": "Varistor",
+        "voltageUnit": "V",
+        "currentUnit": "A",
+        "powerUnit": "W",
+        "abbreviation": "D",
+        "manufacturer": "DNR",
+        "partNumber": "7D471K",
+        "voltage": "470",
+        "current": "1500",
+        "power": "1/4"
+      },
+      {
+        "id": "comp-1797734034415-xjfpjfam1",
+        "componentType": "Resistor",
+        "designator": "DNR2",
+        "layer": "top",
+        "x": -7562.4641,
+        "y": -1008.8787,
+        "color": "#6A3D9A",
+        "size": 35,
+        "pinCount": 2,
+        "pinConnections": [
+          "57",
+          "58"
+        ],
+        "notes": null,
+        "orientation": 0,
+        "flipX": false,
+        "flipY": false,
+        "componentDefinitionKey": "Resistors:Varistor",
+        "resistorType": "Variable",
+        "vrType": "Varistor",
+        "voltageUnit": "V",
+        "currentUnit": "A",
+        "powerUnit": "W",
+        "abbreviation": "D",
+        "manufacturer": "DNR",
+        "partNumber": "7D471K",
+        "voltage": "470",
+        "current": "1500",
+        "power": "1/4"
+      },
+      {
+        "id": "comp-1797734035740-ya12spdqz",
+        "componentType": "Resistor",
+        "designator": "DNR3",
+        "layer": "top",
+        "x": -7554.4641,
+        "y": -865.8787,
+        "color": "#6A3D9A",
+        "size": 35,
+        "pinCount": 2,
+        "pinConnections": [
+          "53",
+          "54"
+        ],
+        "notes": null,
+        "orientation": 0,
+        "flipX": false,
+        "flipY": false,
+        "componentDefinitionKey": "Resistors:Varistor",
+        "resistorType": "Variable",
+        "vrType": "Varistor",
+        "voltageUnit": "V",
+        "currentUnit": "A",
+        "powerUnit": "W",
+        "abbreviation": "D",
+        "manufacturer": "DNR",
+        "partNumber": "7D471K",
+        "voltage": "470",
+        "current": "1200",
+        "power": "1/4",
+        "mountingType": "Through-hole"
+      },
+      {
+        "id": "comp-1797734071448-d1hza1vcx",
+        "componentType": "Resistor",
+        "designator": "NTC1",
+        "layer": "top",
+        "x": -7907.4641,
+        "y": -1163.8787,
+        "color": "#6A3D9A",
+        "size": 35,
+        "pinCount": 2,
+        "pinConnections": [
+          "45",
+          "46"
+        ],
+        "notes": null,
+        "orientation": 0,
+        "flipX": false,
+        "flipY": false,
+        "componentDefinitionKey": "Resistors:Thermistor",
+        "resistorType": "Thermistor",
+        "resistanceUnit": "Ohm",
+        "thermistorType": "NTC",
+        "abbreviation": "N",
+        "partNumber": "20S050",
+        "resistance": "5"
+      },
+      {
+        "id": "comp-1797734273476-16xh1zr85",
+        "componentType": "Inductor",
+        "designator": "L1",
+        "layer": "top",
+        "x": -8651.991,
+        "y": -1326.9412,
+        "color": "#6A3D9A",
+        "size": 35,
+        "pinCount": 2,
+        "pinConnections": [
+          "3",
+          "4"
+        ],
+        "notes": null,
+        "orientation": 0,
+        "flipX": false,
+        "flipY": false,
+        "componentDefinitionKey": "Passive Components:Inductor",
+        "passiveType": "Inductor",
+        "inductanceUnit": "mH",
+        "currentUnit": "A",
+        "resistanceUnit": "Ohm",
+        "abbreviation": "L",
+        "inductance": "1",
+        "current": "1",
+        "resistance": "3"
+      },
+      {
+        "id": "comp-1797734665808-mqgfpkho9",
+        "componentType": "Resistor",
+        "designator": "R2",
+        "layer": "top",
+        "x": -7841.5379,
+        "y": -1550.653,
+        "color": "#6A3D9A",
+        "size": 35,
+        "pinCount": 2,
+        "pinConnections": [
+          "77",
+          "78"
+        ],
+        "notes": null,
+        "orientation": 0,
+        "flipX": false,
+        "flipY": false,
+        "componentDefinitionKey": "Resistors:Standard",
+        "resistorType": "Standard",
+        "resistanceUnit": "kOhm",
+        "powerUnit": "W",
+        "tolerance": "+/-5%",
+        "abbreviation": "R",
+        "resistance": "470",
+        "power": "1/2"
+      },
+      {
+        "id": "comp-1797734679239-n5d7o9bvr",
+        "componentType": "Resistor",
+        "designator": "R1",
+        "layer": "top",
+        "x": -7392.795,
+        "y": -1530.4145,
+        "color": "#6A3D9A",
+        "size": 35,
+        "pinCount": 2,
+        "pinConnections": [
+          "79",
+          "80"
+        ],
+        "notes": null,
+        "orientation": 0,
+        "flipX": false,
+        "flipY": false,
+        "componentDefinitionKey": "Resistors:Standard",
+        "resistorType": "Standard",
+        "resistanceUnit": "kOhm",
+        "powerUnit": "W",
+        "tolerance": "+/-5%",
+        "abbreviation": "R",
+        "resistance": "470",
+        "power": "1/2"
+      },
+      {
+        "id": "comp-1797741746109-pi6uu6cej",
+        "componentType": "Connector",
+        "designator": "LN3",
+        "layer": "top",
+        "x": -7126.1179,
+        "y": -1271.849,
+        "color": "#6A3D9A",
+        "size": 35,
+        "pinCount": 1,
+        "pinConnections": [
+          "71"
+        ],
+        "notes": null,
+        "orientation": 0,
+        "flipX": false,
+        "flipY": false,
+        "componentDefinitionKey": "Connectors & Switches:Connector",
+        "connectorType": "Connector",
+        "pinNames": [
+          ""
+        ],
+        "gender": "N/A",
+        "abbreviation": "L"
+      },
+      {
+        "id": "comp-1797741758557-qe7a6trgv",
+        "componentType": "Connector",
+        "designator": "LN2",
+        "layer": "top",
+        "x": -7120.4678,
+        "y": -1116.763,
+        "color": "#6A3D9A",
+        "size": 35,
+        "pinCount": 1,
+        "pinConnections": [
+          "69"
+        ],
+        "notes": null,
+        "orientation": 0,
+        "flipX": false,
+        "flipY": false,
+        "componentDefinitionKey": "Connectors & Switches:Connector",
+        "connectorType": "Connector",
+        "pinNames": [
+          ""
+        ],
+        "gender": "N/A",
+        "abbreviation": "L"
+      },
+      {
+        "id": "comp-1797741780499-ezisg26tb",
+        "componentType": "Connector",
+        "designator": "LN1",
+        "layer": "top",
+        "x": -7118.5388,
+        "y": -952.0736,
+        "color": "#6A3D9A",
+        "size": 35,
+        "pinCount": 1,
+        "pinConnections": [
+          "67"
+        ],
+        "notes": null,
+        "orientation": 0,
+        "flipX": false,
+        "flipY": false,
+        "componentDefinitionKey": "Connectors & Switches:Connector",
+        "connectorType": "Connector",
+        "pinNames": [
+          ""
+        ],
+        "gender": "N/A",
+        "abbreviation": "L"
+      },
+      {
+        "id": "comp-1797744967399-9q6kkqfbt",
+        "componentType": "Connector",
+        "designator": "AC110V",
+        "layer": "top",
+        "x": -7226.4277,
+        "y": -1564.2835,
+        "color": "#6A3D9A",
+        "size": 35,
+        "pinCount": 1,
+        "pinConnections": [
+          "82"
+        ],
+        "notes": null,
+        "orientation": 0,
+        "flipX": false,
+        "flipY": false,
+        "componentDefinitionKey": "Connectors & Switches:Connector",
+        "connectorType": "Connector",
+        "pinNames": [
+          ""
+        ],
+        "gender": "N/A",
+        "abbreviation": "A"
+      },
+      {
+        "id": "comp-1797745182260-j97cewdnl",
+        "componentType": "IntegratedCircuit",
+        "designator": "TR1",
+        "layer": "top",
+        "x": -8497.3717,
+        "y": -981.9475,
+        "color": "#6A3D9A",
+        "size": 35,
+        "pinCount": 3,
+        "pinConnections": [
+          "33",
+          "32",
+          "31"
+        ],
+        "notes": null,
+        "orientation": 0,
+        "flipX": false,
+        "flipY": false,
+        "componentDefinitionKey": "Semiconductors:Integrated Circuit",
+        "semiconductorType": "IntegratedCircuit",
+        "pinNames": [
+          "VIN",
+          "GND",
+          "VOUT"
+        ],
+        "abbreviation": "T",
+        "datasheetFileName": "datasheets/L7805CV.PDF",
+        "pinData": [
+          {
+            "name": "VIN"
+          },
+          {
+            "name": "GND"
+          },
+          {
+            "name": "VOUT"
+          }
+        ],
+        "manufacturer": "STM",
+        "partNumber": "L7805CV",
+        "packageType": "Other",
+        "icType": "Linear Regulator",
+        "mountingType": "Through-hole"
+      }
+    ],
+    "componentsBottom": [],
+    "grounds": [],
+    "powers": []
+  },
+  "powerBuses": [
+    {
+      "id": "powerbus-default",
+      "name": "+5VDC",
+      "voltage": "+5",
+      "color": "#ff0000"
+    }
+  ],
+  "groundBuses": [
+    {
+      "id": "groundbus-circuit",
+      "name": "GND",
+      "color": "#000000"
+    }
+  ],
+  "groups": [],
+  "pointIdCounter": 100,
+  "designatorCounters": {
+    "C": 12,
+    "CE": 6,
+    "BR": 1,
+    "D": 5,
+    "F": 2,
+    "Q": 1,
+    "U": 2,
+    "Z": 2,
+    "J": 9,
+    "RV": 3,
+    "RT": 1,
+    "L": 1,
+    "R": 2
+  },
+  "autoAssignDesignators": true,
+  "useGlobalDesignatorCounters": false,
+  "traceColors": {
+    "top": "#AA4499",
+    "bottom": "#F781BF"
+  },
+  "traceSizes": {
+    "top": 8,
+    "bottom": 8
+  },
+  "padColors": {
+    "top": "#0072B2",
+    "bottom": "#56B4E9"
+  },
+  "padSizes": {
+    "top": 10,
+    "bottom": 10
+  },
+  "componentColors": {
+    "top": "#6A3D9A",
+    "bottom": "#9467BD"
+  },
+  "componentSizes": {
+    "top": 35,
+    "bottom": 18
+  },
+  "testPointColors": {
+    "top": "#FFFF00",
+    "bottom": "#FFFF00"
+  },
+  "testPointSizes": {
+    "top": 15,
+    "bottom": 15
+  },
+  "componentConnectionColor": "#E69F00",
+  "componentConnectionSize": 4,
+  "toolLayerDefaults": {
+    "trace": "top",
+    "pad": "top",
+    "testPoint": "bottom",
+    "component": "top"
+  },
+  "toolSettings": {
+    "trace": {
+      "color": "#AA4499",
+      "size": 8
+    },
+    "via": {
+      "color": "#2CA02C",
+      "size": 30
+    },
+    "pad": {
+      "color": "#0072B2",
+      "size": 10
+    },
+    "component": {
+      "color": "#6A3D9A",
+      "size": 35
+    },
+    "ground": {
+      "color": "#000000",
+      "size": 25
+    },
+    "power": {
+      "color": "#ff0000",
+      "size": 25
+    }
+  },
+  "locks": {
+    "areImagesLocked": false,
+    "areViasLocked": false,
+    "arePadsLocked": false,
+    "areTracesLocked": false,
+    "areComponentsLocked": false,
+    "areGroundNodesLocked": false,
+    "arePowerNodesLocked": false
+  },
+  "visibility": {
+    "showViasLayer": true,
+    "showTopPadsLayer": true,
+    "showBottomPadsLayer": true,
+    "showTopTracesLayer": true,
+    "showBottomTracesLayer": true,
+    "showTopTestPointsLayer": true,
+    "showBottomTestPointsLayer": true,
+    "showTopComponents": true,
+    "showBottomComponents": true,
+    "showPowerLayer": true,
+    "showGroundLayer": true,
+    "showConnectionsLayer": true,
+    "showTraceCornerDots": true,
+    "showTraceEndDots": true,
+    "componentIconDisplay": "designator",
+    "netHighlightDimmingLevel": 70,
+    "showICPinNumbers": true,
+    "showICPinNames": true,
+    "showComponentPinNames": true,
+    "pinNumberPosition": "upper-right",
+    "pinNumberFontSize": 11,
+    "transparency": 6,
+    "isBottomView": false
+  },
+  "autoSave": {
+    "enabled": true,
+    "interval": 5,
+    "baseName": "grizzly-feeder"
+  },
+  "projectInfo": {
+    "name": "grizzly-feeder"
+  },
+  "aiSettings": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite"
+  },
+  "projectNotes": [],
+  "symptomColumns": [
+    "Item",
+    "Symptom"
+  ],
+  "noteColumns": [
+    "Item",
+    "Notes"
+  ],
+  "projectMetadata": {
+    "productName": "Grizzly Feeder Power Board",
+    "modelNumber": "SUT-19522",
+    "manufacturer": "Grizzly",
+    "dateManufactured": "2026-12-20"
+  },
+  "troubleshootingResults": null,
+  "dismissedErrors": [],
+  "nodeProperties": {},
+  "homeViews": {
+    "0": {
+      "pcbReferenceX": 0,
+      "pcbReferenceY": 0,
+      "cameraWorldCenterX": 0,
+      "cameraWorldCenterY": 0,
+      "x": 0,
+      "y": 0,
+      "zoom": 0.7178819444444444,
+      "viewRotation": 0,
+      "viewFlipX": false,
+      "isBottomView": false,
+      "transparency": 0,
+      "showTopImage": true,
+      "showBottomImage": true,
+      "showViasLayer": true,
+      "showTopTracesLayer": true,
+      "showBottomTracesLayer": true,
+      "showTopPadsLayer": true,
+      "showBottomPadsLayer": true,
+      "showTopTestPointsLayer": true,
+      "showBottomTestPointsLayer": true,
+      "showTopComponents": true,
+      "showBottomComponents": true,
+      "showPowerLayer": true,
+      "showGroundLayer": true,
+      "showConnectionsLayer": true
+    }
+  },
+  "toolInstances": {
+    "via": {
+      "id": "via",
+      "name": "Via",
+      "color": "#2CA02C",
+      "size": 30
+    },
+    "padTop": {
+      "id": "padTop",
+      "name": "Pad (Top)",
+      "color": "#0072B2",
+      "size": 10
+    },
+    "padBottom": {
+      "id": "padBottom",
+      "name": "Pad (Bottom)",
+      "color": "#56B4E9",
+      "size": 10
+    },
+    "testPointTop": {
+      "id": "testPointTop",
+      "name": "Test Point (Top)",
+      "color": "#FFFF00",
+      "size": 15
+    },
+    "testPointBottom": {
+      "id": "testPointBottom",
+      "name": "Test Point (Bottom)",
+      "color": "#FFFF00",
+      "size": 15
+    },
+    "traceTop": {
+      "id": "traceTop",
+      "name": "Trace (Top)",
+      "color": "#AA4499",
+      "size": 8
+    },
+    "traceBottom": {
+      "id": "traceBottom",
+      "name": "Trace (Bottom)",
+      "color": "#F781BF",
+      "size": 8
+    },
+    "componentTop": {
+      "id": "componentTop",
+      "name": "Component (Top)",
+      "color": "#6A3D9A",
+      "size": 35
+    },
+    "componentBottom": {
+      "id": "componentBottom",
+      "name": "Component (Bottom)",
+      "color": "#9467BD",
+      "size": 35
+    },
+    "power": {
+      "id": "power",
+      "name": "Power",
+      "color": "#ff0000",
+      "size": 25
+    },
+    "ground": {
+      "id": "ground",
+      "name": "Ground",
+      "color": "#000000",
+      "size": 25
+    }
+  },
+  "projectStats": {
+    "sessionCount": 20,
+    "lastPromptDate": null,
+    "lastPromptSession": 0,
+    "totalWorkTimeMs": 34800000,
+    "donatedDate": null,
+    "declinedDate": null,
+    "bomsGenerated": 0,
+    "netlistsGenerated": 30,
+    "componentsIdentified": 0,
+    "schematicsGenerated": 5,
+    "troubleshootingAnalyses": 0,
+    "explainCircuitRuns": 0,
+    "datasheetExtractions": 1,
+    "measurementRuns": 0,
+    "errorCheckRuns": 6
+  }
+}

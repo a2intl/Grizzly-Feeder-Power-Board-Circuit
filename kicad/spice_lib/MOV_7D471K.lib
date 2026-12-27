@@ -1,0 +1,10 @@
+.subckt MOV_7D471K 1 2 params: V1MA=470 ALPHA=22 CPAR=115p RLEAK=100Meg LLEAD=5n RSERIES=0.15
+L_LEAD 1 3 {LLEAD}
+R_SER  3 4 {RSERIES}
+C_PAR  4 2 {CPAR}
+R_LEAK 4 2 {RLEAK}
+
+* tanh() strictly bounds input to [0, 10] so pow() never overflows float64
+B_MOV  4 2 I = 1m * sgn(V(4,2)) * pow(10 * tanh(abs(V(4,2)) / (10 * {V1MA})), {ALPHA})
+.ends MOV_7D471K
+

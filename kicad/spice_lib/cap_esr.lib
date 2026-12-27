@@ -1,0 +1,6 @@
+* Capacitor with ESR (defaults to 10uF, 0.1 Ohm if not passed)
+.subckt CAP_ESR 1 2 PARAMS: CVAL=10u ESR=0.1
+R_esr 1 int {ESR}
+C_ideal int 2 {CVAL}
+.ends CAP_ESR
+

@@ -1,0 +1,21 @@
+* Behavioral SPICE Model for STMicroelectronics L7805CV (TO-220)
+* Vout = 5.0V, Vdropout = 2.0V, Imax = 1.5A, Iq = 5mA
+* Compatible with KiCad / ngspice
+
+.subckt L7805CV 1 2 3 params: VOUT=5.0 VDO=2.0 IMAX=1.5 IQ=5m ROUT=0.02
+* Pin mapping: 1=IN, 2=GND, 3=OUT
+
+* Smooth quiescent current turn-on around Vin = 1.5V (no hard ?: step)
+B_IQ 1 2 I = {IQ} * 0.5 * (1 + tanh((V(1,2) - 1.5) * 5)) + V(1,2) * 1u
+
+* Smooth regulated reference accounting for 2.0V dropout
+B_VREF VREG 2 V = 0.5 * ({VOUT} + max(0, V(1,2) - {VDO}) - sqrt(pow({VOUT} - max(0, V(1,2) - {VDO}), 2) + 0.01))
+
+* Current-limited pass stage (clamps output current at IMAX = 1.5A)
+R_SERIES VREG OUT_INT {ROUT}
+B_LIM OUT_INT 3 I = tanh(V(OUT_INT,3) / ({ROUT} * {IMAX})) * {IMAX}
+
+* Small internal output capacitance for transient stability
+C_OUT 3 2 100p
+.ends L7805CV
+

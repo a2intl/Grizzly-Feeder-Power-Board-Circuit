@@ -1,0 +1,2 @@
+* UF4007 1000V 1A Ultrafast Recovery Rectifier (trr = 75ns datasheet, TT = 30ns SPICE)
+.model UF4007 D(IS=45n N=1.95 RS=0.06 BV=1000 IBV=5u CJO=25p VJ=0.7 M=0.33 FC=0.5 TT=30n)

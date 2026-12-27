@@ -1,0 +1,9 @@
+* GBU1010 1000V 10A Single-Phase Bridge Rectifier
+* Pin order: 1=(+)  2=(~)  3=(~)  4=(-)
+.subckt GBU1010 1 2 3 4
+D1 2 1 D_GBU1010
+D2 3 1 D_GBU1010
+D3 4 2 D_GBU1010
+D4 4 3 D_GBU1010
+.model D_GBU1010 D(Is=50n N=1.85 Rs=0.018 BV=1000 IBV=5u Cjo=120p VJ=0.7 M=0.33 TT=3u)
+.ends GBU1010

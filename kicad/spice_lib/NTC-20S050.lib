@@ -1,0 +1,7 @@
+.subckt NTC_20S050 1 2 params: R25=5.0 B=3000 DELTA=0.025 TAU=110 TAMB=25
+B_TEMP T_CLAMP 0 V = min(max(V(T_RISE), -50), 500)
+B_R 1 2 I = V(1,2) / ({R25} * exp({B} * (1/(V(T_CLAMP) + {TAMB} + 273.15) - 1/({TAMB} + 273.15))))
+B_PWR 0 T_RISE I = pow(V(1,2), 2) / ({R25} * exp({B} * (1/(V(T_CLAMP) + {TAMB} + 273.15) - 1/({TAMB} + 273.15))))
+R_TH T_RISE 0 {1/DELTA}
+C_TH T_RISE 0 {TAU*DELTA}
+.ends NTC_20S050

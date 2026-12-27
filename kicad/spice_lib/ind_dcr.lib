@@ -1,0 +1,6 @@
+* Inductor with DC Winding Resistance & Core Loss Damping
+.subckt IND_DCR 1 2 PARAMS: LVAL=1m DCR=5 RP=4.7k
+R_dcr 1 int {DCR}
+L_ideal int 2 {LVAL}
+R_core 1 2 {RP}
+.ends IND_DCR

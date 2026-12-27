@@ -1,0 +1,72 @@
+* Behavioral SPICE Model for STMicroelectronics VIPer22ADIP (DIP-8)
+* 60kHz Offline SMPS Primary Switcher (730V MOSFET, Burst-Mode + Latched Current-Mode PWM, UVLO)
+* Compatible with KiCad / ngspice
+
+.subckt VIPER22ADIP 1 2 3 4 5 6 7 8
+* Pin mapping: 1=SOURCE, 2=SOURCE, 3=FB, 4=VDD, 5=DRAIN, 6=DRAIN, 7=DRAIN, 8=DRAIN
+
+* Tie SOURCE pins together and DRAIN pins together
+R_SRC12 1 2 1u
+R_DRN5 5 D_INT 1u
+R_DRN6 6 D_INT 1u
+R_DRN7 7 D_INT 1u
+R_DRN8 8 D_INT 1u
+
+* 1. High-Voltage Startup Current Source (~1mA only when UVLO latch is fully OFF)
+B_STARTUP D_INT 4 I = 1.0m * (1 + tanh((V(D_INT,1) - 25) * 0.5)) * 0.5 * (1 - tanh((V(UVLO_STATE,1) - 0.2) * 20))
+
+* 2. VDD Supply Quiescent Current & 42V Zener Clamp (referenced to SOURCE pin 1)
+R_VDD 4 1 150k
+D_OVP 1 4 D_Z42
+.model D_Z42 D(BV=42 IBV=1m RS=5)
+
+* 3. Bistable UVLO Hysteresis Latch (Turns ON at VDD >= 14.5V, snaps OFF at VDD <= 8.0V)
+B_UVLO UVLO_OK 1 V = 0.5 * (1 + tanh((V(4,1) - (14.5 - 6.5 * V(UVLO_STATE,1))) * 50))
+R_UVLO UVLO_OK UVLO_STATE 1k
+C_UVLO UVLO_STATE 1 50n
+
+* 4. Feedback Input Stage (1k + 1nF filter + 1.2k input impedance + 1V offset above SOURCE)
+R_FB_DAMP 3 FB_FILT 1k
+C_FB_DAMP FB_FILT 1 1n
+R_FB FB_FILT FB_INT 1.2k
+V_FB_OFF FB_INT 1 DC 1.0
+
+* 5. 60 kHz Sawtooth Oscillator (referenced to SOURCE pin 1)
+V_SAW SAW_RAW 1 PULSE(0 1 1u 12.5u 200n 200n 16.67u)
+B_SAW SAW 1 V = V(SAW_RAW,1) * V(UVLO_STATE,1)
+
+* 6. Integrated 730V Power MOSFET + Critically Damped Coss + Current Sense
+V_SENSE S_INT 1 DC 0
+M_SW D_INT GATE S_INT S_INT VIPER_MOS
+.model VIPER_MOS NMOS(VTO=3.0 KP=0.12 RD=8.0 RS=1.0 CBD=35p CBS=60p CGSO=50p CGDO=15p)
+
+R_COSS D_INT COSS_MID 2.2k
+C_COSS COSS_MID 1 330p
+
+F_ISENSE 1 IS_DEL V_SENSE 1.0
+R_LEB IS_DEL 1 1.0
+C_LEB IS_DEL 1 50n
+
+* 7. Race-Free Hysteretic Burst-Mode + Hysteretic SR Latch
+B_BURST BURST_OK 1 V = 0.5 * (1 + tanh(((1.85 + 0.20 * V(BURST_STATE,1)) - V(FB_FILT,1)) * 20))
+R_BURST BURST_OK BURST_STATE 100
+C_BURST BURST_STATE 1 50n
+
+B_SET PWM_SET 1 V = V(UVLO_OK,1) * V(BURST_OK,1)
++ * 0.5 * (1 + tanh((V(SAW,1) - 0.02) * 100))
++ * 0.5 * (1 + tanh((0.08 - V(SAW,1)) * 100))
+
+B_RST PWM_RST 1 V = 1 - (V(UVLO_OK,1) * V(BURST_OK,1)
++ * 0.5 * (1 + tanh((0.75 - V(SAW,1)) * 30))
++ * 0.5 * (1 + tanh((0.7 - V(IS_DEL,1)) * 30))
++ * 0.5 * (1 + tanh((V(FB_FILT,1) - (V(IS_DEL,1)*1.4 + V(SAW,1)*0.3)) * 8)))
+
+B_LATCH LATCH_DRV 1 V = 0.5 * (1 + tanh(((1 - V(PWM_RST,1)) * (V(PWM_SET,1) + 0.8 * V(LATCH_Q,1)) - 0.45) * 12))
+R_LATCH LATCH_DRV LATCH_Q 100
+C_LATCH LATCH_Q 1 500p
+
+* Gate Driver
+B_PWM GATE_CMD 1 V = 10 * V(LATCH_Q,1)
+R_GATE GATE_CMD GATE 50
+C_GATE GATE 1 200p
+.ends VIPER22ADIP
