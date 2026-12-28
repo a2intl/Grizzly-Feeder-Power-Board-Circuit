@@ -1,5 +1,5 @@
 # Grizzly-Feeder-Power-Board-Circuit
-Grizzly Easy Feeder model T33295 power board circuit, part number P0826062, SUT-19522, v 94-V0
+Grizzly Easy Feeder model T33295 power board circuit, part number P0826062, J011238-1, SUT-19522, v 94-V0
 
 I was helping a friend fix his Grizzly Easy Feeder and his power board had a blown Viper22 voltage
 regulator chip so none of the display or buttons were working (and so the whole thing was not working).
