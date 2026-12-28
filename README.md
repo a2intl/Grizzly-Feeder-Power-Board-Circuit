@@ -6,7 +6,8 @@ regulator chip so none of the display or buttons were working (and so the whole 
 This feeder is apparently a rebranded Co-Matic DC70, so these schematics may be useful for the power
 board in that product too.
 
-Took some photos, reverse-engineered it in https://pcbtracer.com , schematic-diagrammed it in KiCad, and 
+Took some photos, reverse-engineered it in https://pcbtracer.com , schematic-diagrammed it in KiCad, 
+and with some effort and guessing at zener diode values got it simulating in ngspice, and 
 given the paucity of information about this board anywhere on the internet, thought it would be good to 
 share this publicly.
 
