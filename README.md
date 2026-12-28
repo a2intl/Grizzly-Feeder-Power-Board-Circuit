@@ -22,3 +22,19 @@ For your safety, make sure to discharge the large 1000µF capacitors with a suff
 (~1kΩ, >5W, >5sec, >350V) after disconnection, to avoid shock from the high voltages that are present when 
 connected to mains voltage and for a significant time (>10 minutes) after disconnection. Use extreme caution if it
 is necessary to probe or handle a board with live mains voltages, which can be >310V on this board.
+
+## Screenshots
+
+
+* pcbtracer.com photo/diagram
+
+![pcbtracer photo/diagram](screenshots/pcbtracer.png)
+
+* KiCad circuit
+
+![KiCad Circuit](screenshots/kicad.png)
+
+* KiCad ngspice
+
+![KiCad Spice](screenshots/spice.png)
+
